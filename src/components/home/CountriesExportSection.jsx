@@ -5,7 +5,7 @@ export default function CountriesExportSection() {
   return (
     <section
       id="export-countries"
-      className="relative w-full bg-[#BA0A0E] text-white py-14 sm:py-18 lg:py-22 overflow-hidden select-none border-t border-red-800/40"
+      className="relative w-full bg-[#BA0A0E] text-white py-14 sm:py-18 lg:py-22 overflow-hidden select-none border-t border-white/20"
       aria-label="Countries We Export To - MF Industrial Solutions"
     >
       {/* Subtle industrial grid texture overlay */}

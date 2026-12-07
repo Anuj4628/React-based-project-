@@ -11,7 +11,6 @@ const quickLinks = [
   { name: 'Why Choose Us', href: '/#why-choose-us' },
   { name: 'Why Galvanizing', href: '/#why-galvanizing' },
   { name: 'Industries We Serve', href: '/#industries' },
-  { name: 'Our Clients', href: '/#clients' },
   { name: 'Countries We Export To', href: '/#export-countries' },
   { name: 'Contact Us', href: '/contact' },
 ];

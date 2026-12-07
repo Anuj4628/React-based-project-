@@ -7,7 +7,6 @@ import ProductsSection from '@/components/home/ProductsSection';
 import WhyChooseUs from '@/components/home/WhyChooseUs';
 import WhyGalvanizingSection from '@/components/home/WhyGalvanizingSection';
 import IndustriesSection from '@/components/home/IndustriesSection';
-import ClientsSection from '@/components/home/ClientsSection';
 import CountriesExportSection from '@/components/home/CountriesExportSection';
 import CTASection from '@/components/common/CTASection';
 
@@ -26,7 +25,6 @@ export default function Home() {
       <WhyChooseUs />
       <WhyGalvanizingSection />
       <IndustriesSection />
-      <ClientsSection />
       <CountriesExportSection />
       <CTASection />
     </>
