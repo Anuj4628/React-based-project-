@@ -3,6 +3,19 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, ArrowRight, FileText, ChevronDown } from 'lucide-react';
 import { productsCatalogue } from '@/data/productsCatalogue';
 
+const dropdownProductSlugs = [
+  'flanges',
+  'bracket',
+  'grating',
+  'angle',
+  'pipe',
+  'steel-frame',
+];
+
+const dropdownProducts = productsCatalogue.filter((prod) =>
+  dropdownProductSlugs.includes(prod.slug)
+);
+
 const navItems = [
   { name: 'Home', id: 'home', path: '/' },
   { name: 'About Us', id: 'about', path: '/about' },
@@ -186,7 +199,7 @@ export default function Navbar() {
                         <div className="absolute top-full left-1/2 -translate-x-1/2 pt-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
                           <div className="w-56 bg-white rounded-2xl shadow-2xl border border-red-100 py-2.5 px-2 overflow-hidden">
                             <div className="flex flex-col gap-0.5">
-                              {productsCatalogue.map((prod) => (
+                              {dropdownProducts.map((prod) => (
                                 <Link
                                   key={prod.slug}
                                   to={`/products/${prod.slug}`}
@@ -315,7 +328,7 @@ export default function Navbar() {
                           type="button"
                           onClick={() => setMobileProductExpanded(!mobileProductExpanded)}
                           className="p-1 rounded-lg hover:bg-neutral-200/60 text-[#0C0C0C]"
-                          aria-label="Expand 12 products list"
+                          aria-label="Expand products list"
                         >
                           <ChevronDown
                             className={`w-5 h-5 transition-transform duration-200 ${
@@ -325,7 +338,7 @@ export default function Navbar() {
                         </button>
                       </div>
 
-                      {/* Mobile 12-Product Sub-List */}
+                      {/* Mobile Product Sub-List */}
                       {mobileProductExpanded && (
                         <div className="pl-3 pr-1 py-1 space-y-1 bg-white/60 rounded-xl border border-red-100 my-1 animate-in fade-in duration-150">
                           <Link
@@ -333,9 +346,9 @@ export default function Navbar() {
                             onClick={() => setMobileMenuOpen(false)}
                             className="block px-3 py-2 text-[14px] font-bold text-[#C10A0E] hover:bg-red-50 rounded-lg"
                           >
-                            All 12 Products (Catalogue) →
+                            All Products (Catalogue) →
                           </Link>
-                          {productsCatalogue.map((prod) => (
+                          {dropdownProducts.map((prod) => (
                             <Link
                               key={prod.slug}
                               to={`/products/${prod.slug}`}

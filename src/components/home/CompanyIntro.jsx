@@ -61,13 +61,13 @@ export default function CompanyIntro() {
             {/* Professional, Factual Company Paragraphs */}
             <div className="space-y-4 text-[15px] sm:text-[16px] xl:text-[16.5px] leading-relaxed text-[#374151] mb-8 sm:mb-10">
               <p>
-                <strong className="font-semibold text-[#0C0C0C]">MetalForge Industrial Solutions</strong> is focused on delivering practical steel fabrication and industrial manufacturing solutions to meet diverse project requirements.
+                <strong className="font-semibold text-[#0C0C0C]">MetalForge Industrial Solutions</strong> is a manufacturer, trader and supplier of quality steel materials and industrial products, catering to diverse project and industrial requirements.
               </p>
               <p>
-                From custom steel fabrication and precision plate cutting to drilling and fabricated industrial components, our approach is centered on understanding project needs and delivering solutions with attention to accuracy, quality, and reliability.
+                We specialize in steel fabrication, material supply, precision plate cutting, drilling and customized industrial components, with a strong focus on quality, accuracy and reliability.
               </p>
               <p>
-                For projects requiring hot-dip galvanizing, we coordinate with approved galvanizing partners to support protective finishing requirements—maintaining disciplined inspection and quality oversight from preparation to dispatch.
+                We also deal in fabricated and galvanized materials, providing solutions to meet different industrial requirements with a focus on quality and dependable service.
               </p>
             </div>
 
