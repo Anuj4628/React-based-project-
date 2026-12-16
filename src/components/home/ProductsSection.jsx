@@ -42,7 +42,7 @@ export default function ProductsSection() {
 
           {/* Subtitle Description */}
           <p className="text-white/90 text-[13.5px] sm:text-[15px] leading-relaxed max-w-2xl mx-auto font-normal">
-            Precision-engineered galvanized steel flanges, mounting brackets, industrial gratings, structural angles, hollow section pipes, and custom steel frames built to industry standards.
+            Precision-engineered hot-dip galvanized fabricated puddle flanges, mounting brackets, industrial gratings, structural angles, hollow section pipes, and custom steel frames built to industry standards.
           </p>
         </div>
 
@@ -58,16 +58,16 @@ export default function ProductsSection() {
               className="group bg-white rounded-2xl p-4 sm:p-5 flex flex-col justify-between shadow-xl shadow-red-950/15 hover:shadow-2xl hover:shadow-red-950/30 border border-white/25 transition-all duration-300 hover:-translate-y-1.5 h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#BA0A0E]"
             >
               <div>
-                {/* Consistent 16:10 Image Container */}
-                <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden bg-neutral-100 shadow-inner mb-4">
+                {/* Consistent 4:3 Image Container */}
+                <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#F5F5F5] border border-neutral-200/70 p-2 flex items-center justify-center shadow-inner mb-4">
                   <img
                     src={prod.image}
                     alt={prod.imageAlt}
-                    className="w-full h-full object-cover object-center transform transition-transform duration-500 group-hover:scale-105"
+                    className="max-h-full max-w-full object-contain transform transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
                   {/* Subtle category badge */}
-                  <span className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 backdrop-blur-sm text-[#C10A0E] text-[10px] font-bold uppercase tracking-wider shadow-sm border border-red-100">
+                  <span className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md bg-white/95 backdrop-blur-sm text-[#C10A0E] text-[10px] font-bold uppercase tracking-wider shadow-sm border border-red-100">
                     {prod.category}
                   </span>
                 </div>

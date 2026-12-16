@@ -1,30 +1,30 @@
 /**
  * Master Data for MF Industrial Solutions "Our Products" Section (Home Page)
  * Synchronized with Product Navigation Dropdown:
- * 1. Flanges, 2. Bracket, 3. Grating, 4. Angle, 5. Pipe, 6. Steel Frame
+ * 1. Puddle Flange, 2. Bracket, 3. Grating, 4. Angle, 5. Pipe, 6. Steel Frame
  */
 export const productsData = [
   {
-    id: 'galvanized-flanges',
-    slug: 'flanges',
+    id: 'galvanized-puddle-flange',
+    slug: 'puddle-flange',
     number: '01',
-    category: 'PIPE FLANGES',
-    title: 'Flanges',
+    category: 'FABRICATED PUDDLE FLANGES',
+    title: 'Puddle Flange',
     description:
-      'High-precision hot-dip galvanized steel pipe flanges engineered for industrial piping, pipeline connections, and critical fluid conveyance systems.',
-    image: '/images/products/product-galvanized-flanges.webp',
-    imageAlt: 'Precision CNC-machined hot-dip galvanized steel pipe flanges with bolt holes',
+      'Precision-fabricated and hot-dip galvanized puddle flanges engineered for watertight concrete wall, tank, and structural pipe penetrations.',
+    image: '/images/products/product-galvanized-puddle-flange.webp',
+    imageAlt: 'Hot-dip galvanized fabricated steel puddle flange with welded water-stop collar and bolted end flange',
   },
   {
     id: 'galvanized-bracket',
     slug: 'bracket',
     number: '02',
-    category: 'FABRICATED BRACKETS',
+    category: 'HOT-DIP GALVANIZED BRACKETS',
     title: 'Bracket',
     description:
-      'Heavy-duty fabricated galvanized steel mounting brackets and structural supports designed for solar racking, equipment mounts, and framing connections.',
+      'Heavy-duty fabricated hot-dip galvanized mounting brackets with welded gusset ribs and slotted bolt holes for structural load support.',
     image: '/images/products/product-galvanized-bracket.webp',
-    imageAlt: 'Galvanized heavy-duty structural steel mounting brackets and support clips',
+    imageAlt: 'Hot-dip galvanized fabricated structural steel mounting brackets with welded gusset ribs and slotted holes',
   },
   {
     id: 'galvanized-grating',
@@ -55,9 +55,9 @@ export const productsData = [
     category: 'HOLLOW SECTIONS',
     title: 'Pipe',
     description:
-      'Heavy-duty hot-dip galvanized hollow steel pipes and rectangular sections designed for structural columns, framework, and industrial fluid conveyance.',
+      'Heavy-duty hot-dip galvanized circular and hollow section steel pipes designed for structural columns, framework, and industrial fluid conveyance.',
     image: '/images/products/product-galvanized-pipe.webp',
-    imageAlt: 'Heavy-duty galvanized rectangular and hollow steel pipes',
+    imageAlt: 'Hot-dip galvanized circular hollow steel pipes with clean cut ends',
   },
   {
     id: 'galvanized-steel-frame',

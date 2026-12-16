@@ -88,14 +88,9 @@ export default function QualityHero() {
                 <source srcSet="/images/quality/quality-hero.webp" type="image/webp" />
                 <img
                   src="/images/quality/quality-hero.jpg"
-                  alt="Quality inspection and verification at MF Industrial Solutions"
-                  className="w-full h-[360px] sm:h-[440px] lg:h-[480px] object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
+                  alt="Stacked hot-dip galvanized steel bar grating panels inspected for dimensional and finish quality at MF Industrial Solutions"
+                  className="w-full h-[340px] sm:h-[420px] lg:h-[450px] object-cover object-[50%_38%] transform transition-transform duration-700 group-hover:scale-105"
                   loading="eager"
-                  onError={(e) => {
-                    // Fallback to existing quality inspection photo if newly generated image is still copying
-                    e.currentTarget.onerror = null;
-                    e.currentTarget.src = '/images/why-choose-us/quality-inspection-dft.webp';
-                  }}
                 />
               </picture>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

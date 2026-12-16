@@ -88,15 +88,15 @@ export default function AboutHero() {
 
           </div>
 
-          {/* Right Column: Large Photorealistic Industrial Plant Image (Span 5) */}
+          {/* Right Column: Large Photorealistic Galvanized Puddle Flanges Image (Span 5) */}
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-3xl overflow-hidden border-2 border-red-100 shadow-2xl shadow-red-950/15 group">
               <picture>
                 <source srcSet="/images/about/about-hero-plant.webp" type="image/webp" />
                 <img
                   src="/images/about/about-hero-plant.jpg"
-                  alt="MF Industrial Solutions Steel & Galvanizing Plant"
-                  className="w-full h-[360px] sm:h-[440px] lg:h-[480px] object-cover object-center transform transition-transform duration-700 group-hover:scale-105"
+                  alt="MF Industrial Solutions - Hot-dip galvanized fabricated steel puddle flanges arranged on industrial pallet"
+                  className="w-full h-[340px] sm:h-[420px] lg:h-[450px] object-cover object-[50%_40%] transform transition-transform duration-700 group-hover:scale-105"
                   loading="eager"
                 />
               </picture>
@@ -105,13 +105,13 @@ export default function AboutHero() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
 
               {/* Floating Industrial Facility Badge */}
-              <div className="absolute bottom-5 left-5 right-5 sm:bottom-6 sm:left-6 sm:right-6 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/40 shadow-xl flex items-center justify-between gap-4">
+              <div className="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/40 shadow-xl flex items-center justify-between gap-4">
                 <div>
                   <span className="text-[11px] font-bold tracking-wider uppercase text-[#C10A0E] block mb-0.5">
                     MANUFACTURING &amp; PROCESSING
                   </span>
                   <h4 className="text-[14px] sm:text-[15.5px] font-bold text-[#0C0C0C] tracking-tight">
-                    Industrial Steel &amp; Galvanizing Facilities
+                    Industrial Steel &amp; Galvanizing Solutions
                   </h4>
                 </div>
                 <div className="w-10 h-10 rounded-xl bg-red-50 flex items-center justify-center shrink-0 text-[#C10A0E]">

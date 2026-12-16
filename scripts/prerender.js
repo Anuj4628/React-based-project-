@@ -95,8 +95,8 @@ const routes = [
   },
   {
     path: '/products/bracket',
-    title: 'Galvanized Steel Mounting Brackets | MF Industrial Solutions',
-    description: 'Custom fabricated galvanized structural steel mounting brackets for solar racking, pipe supports, and industrial equipment framework.',
+    title: 'Hot-Dip Galvanized Fabricated Steel Brackets | MF Industrial Solutions',
+    description: 'Heavy-duty hot-dip galvanized fabricated mounting brackets with welded gusset ribs and slotted bolt holes for pipe supports, solar racking, and industrial structures.',
     canonical: 'https://mfindustrialsolutions.com/products/bracket',
   },
   {
@@ -106,10 +106,10 @@ const routes = [
     canonical: 'https://mfindustrialsolutions.com/products/elbow',
   },
   {
-    path: '/products/flanges',
-    title: 'Galvanized Steel Pipe Flanges | MF Industrial Solutions',
-    description: 'Precision-machined hot-dip galvanized pipe flanges (Weld Neck, Slip-On, Blind, Puddle). Built for high-pressure industrial piping.',
-    canonical: 'https://mfindustrialsolutions.com/products/flanges',
+    path: '/products/puddle-flange',
+    title: 'Hot-Dip Galvanized Fabricated Puddle Flange | MF Industrial Solutions',
+    description: 'Precision-fabricated and hot-dip galvanized puddle flanges engineered for watertight concrete wall, reservoir, and basement pipe penetrations.',
+    canonical: 'https://mfindustrialsolutions.com/products/puddle-flange',
   },
   {
     path: '/products/nut-bolt',

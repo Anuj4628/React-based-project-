@@ -1,8 +1,10 @@
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
 import { heroSlides } from '@/data/heroSlides';
 
 export default function HomeHero() {
+  const navigate = useNavigate();
   const [currentSlideIndex, setCurrentSlideIndex] = useState(0);
   const [progress, setProgress] = useState(0);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
@@ -57,11 +59,26 @@ export default function HomeHero() {
   }, [slideDuration]);
 
   // CTA button interaction handler
-  const handleCtaClick = (e, label) => {
+  const handleCtaClick = (e, targetHref) => {
+    if (!targetHref) return;
     e.preventDefault();
-    const targetElement = document.getElementById(label.toLowerCase().replace(/\s+/g, '-'));
-    if (targetElement) {
-      targetElement.scrollIntoView({ behavior: 'smooth' });
+    if (targetHref.startsWith('/')) {
+      navigate(targetHref);
+      return;
+    }
+    if (targetHref.startsWith('#')) {
+      const targetId = targetHref.slice(1);
+      const fallbackMap = {
+        capabilities: 'about',
+        processing: 'why-galvanizing',
+        galvanizing: 'why-galvanizing',
+      };
+      const el = document.getElementById(targetId) || document.getElementById(fallbackMap[targetId]);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' });
+      } else if (targetId === 'contact' || targetId === 'enquiry') {
+        navigate('/contact');
+      }
     }
   };
 
@@ -120,7 +137,7 @@ export default function HomeHero() {
               {/* Primary CTA: Pure White Button with Black (#111111) Text */}
               <a
                 href={currentSlide.primaryCta.href}
-                onClick={(e) => handleCtaClick(e, currentSlide.primaryCta.label)}
+                onClick={(e) => handleCtaClick(e, currentSlide.primaryCta.href)}
                 className="group inline-flex items-center justify-center px-5 sm:px-6 py-2.5 sm:py-3 rounded-lg bg-white hover:bg-[#F2F2F2] text-[#111111] font-condensed font-bold text-[14px] sm:text-[15px] tracking-wider uppercase shadow-lg shadow-black/20 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all duration-200"
               >
                 <span>{currentSlide.primaryCta.label}</span>
@@ -129,7 +146,7 @@ export default function HomeHero() {
               {/* Secondary CTA: Clean Outlined Button with Arrow */}
               <a
                 href={currentSlide.secondaryCta.href}
-                onClick={(e) => handleCtaClick(e, currentSlide.secondaryCta.label)}
+                onClick={(e) => handleCtaClick(e, currentSlide.secondaryCta.href)}
                 className="group inline-flex items-center gap-2 px-5 sm:px-6 py-2 sm:py-2.5 rounded-lg border-2 border-white/90 hover:bg-white hover:text-[#C10A0E] text-white font-condensed font-bold text-[14px] sm:text-[15px] tracking-wider uppercase hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all duration-200"
               >
                 <span>{currentSlide.secondaryCta.label}</span>
@@ -137,6 +154,12 @@ export default function HomeHero() {
               </a>
             </div>
           </div>
+
+          {/* Subtle Diagonal Seam Line Aligned Exactly with Red Panel Edge */}
+          <div
+            className="hidden lg:block absolute inset-0 bg-white/30 z-20 pointer-events-none hero-diagonal-seam"
+            aria-hidden="true"
+          />
 
           {/* Slide Controls: Previous/Next Arrows & Numbered Indicators with Progress Bars */}
           <div className="relative z-10 pt-2.5 sm:pt-3.5 lg:pt-2.5 xl:pt-3.5 flex items-center gap-3.5 sm:gap-5 border-t border-white/15 shrink-0">
@@ -201,19 +224,9 @@ export default function HomeHero() {
           </div>
         </div>
 
-        {/* RIGHT IMAGE PANEL (57–60% width on desktop, with diagonal seam) */}
-        <div className="relative flex-1 min-h-[300px] sm:min-h-[380px] lg:min-h-0 bg-neutral-900 overflow-hidden lg:-ml-14">
+        {/* RIGHT IMAGE PANEL (57–60% width on desktop, extends cleanly behind diagonal edge) */}
+        <div className="relative flex-1 min-h-[300px] sm:min-h-[380px] lg:min-h-0 bg-neutral-900 overflow-hidden lg:-ml-[60px]">
           
-          {/* Subtle Decorative Angled Seam Border on Desktop */}
-          <div
-            className="hidden lg:block absolute top-0 bottom-0 left-[54px] w-[3px] bg-white/30 z-30 pointer-events-none"
-            style={{
-              transform: 'skewX(-4.2deg)',
-              transformOrigin: 'top left',
-            }}
-            aria-hidden="true"
-          />
-
           {/* Slide Images with Smooth Crossfade */}
           {heroSlides.map((slide, idx) => {
             const isActive = idx === currentSlideIndex;
@@ -267,13 +280,13 @@ export default function HomeHero() {
               {currentSlide.category.cards.map((card, idx) => (
                 <div
                   key={`${currentSlide.id}-card-${idx}`}
-                  onClick={(e) => handleCtaClick(e, card.title)}
+                  onClick={(e) => handleCtaClick(e, currentSlide.primaryCta.href)}
                   className="group relative cursor-pointer bg-white hover:bg-white rounded-lg p-2.5 sm:p-3 xl:p-3.5 px-3.5 sm:px-4 flex items-center justify-between transition-all duration-200 shadow-sm hover:shadow-md hover:-translate-y-0.5 border border-neutral-100"
                   role="button"
                   tabIndex={0}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
-                      handleCtaClick(e, card.title);
+                      handleCtaClick(e, currentSlide.primaryCta.href);
                     }
                   }}
                 >

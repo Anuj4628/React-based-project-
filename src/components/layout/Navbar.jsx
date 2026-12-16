@@ -4,7 +4,7 @@ import { Menu, X, ArrowRight, FileText, ChevronDown } from 'lucide-react';
 import { productsCatalogue } from '@/data/productsCatalogue';
 
 const dropdownProductSlugs = [
-  'flanges',
+  'puddle-flange',
   'bracket',
   'grating',
   'angle',

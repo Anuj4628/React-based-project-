@@ -59,6 +59,15 @@
       clip-path: polygon(0 0, 100% 0, calc(100% - 56px) 100%, 0 100%);
     }
 
+    .hero-diagonal-seam {
+      clip-path: polygon(
+        calc(100% - 3px) 0,
+        100% 0,
+        calc(100% - 56px) 100%,
+        calc(100% - 59px) 100%
+      );
+    }
+
     .category-badge-diagonal {
       clip-path: polygon(0 0, 100% 0, calc(100% - 24px) 100%, 0 100%);
     }
