@@ -7,8 +7,10 @@ const dropdownProductSlugs = [
   'puddle-flange',
   'bracket',
   'grating',
-  'angle',
   'pipe',
+  'angle',
+  'base-plate',
+  'earthing-patti',
   'steel-frame',
 ];
 
@@ -114,11 +116,10 @@ export default function Navbar() {
     <>
       <header
         ref={headerRef}
-        className={`sticky top-0 z-40 w-full transition-all duration-300 ${
-          isScrolled
+        className={`sticky top-0 z-40 w-full transition-all duration-300 ${isScrolled
             ? 'bg-[#F4F5F7]/95 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(12,12,12,0.07)] border-b border-[#D1D5DB] py-2.5 sm:py-3'
             : 'bg-[#F4F5F7] border-b border-[#E2E8F0] py-4 sm:py-5'
-        }`}
+          }`}
       >
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
           <div className="flex items-center justify-between">
@@ -130,11 +131,10 @@ export default function Navbar() {
             >
               {/* Desktop Logo: 220–240px wide, maintaining exact aspect ratio, sharp & transparent */}
               <div
-                className={`hidden sm:flex items-center transition-all duration-300 ${
-                  isScrolled
+                className={`hidden sm:flex items-center transition-all duration-300 ${isScrolled
                     ? 'w-[205px] h-[82px] xl:w-[220px] xl:h-[88px]'
                     : 'w-[220px] h-[88px] xl:w-[240px] xl:h-[96px]'
-                }`}
+                  }`}
               >
                 <img
                   src="/images/logo/logo.png"
@@ -174,23 +174,20 @@ export default function Navbar() {
                     >
                       <Link
                         to={item.path}
-                        className={`group inline-flex items-center gap-1.5 py-2 text-[18px] 2xl:text-[19px] font-semibold tracking-[-0.01em] transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C10A0E] rounded ${
-                          isActive ? 'text-[#C10A0E]' : 'text-[#0C0C0C] hover:text-[#C10A0E]'
-                        }`}
+                        className={`group inline-flex items-center gap-1.5 py-2 text-[18px] 2xl:text-[19px] font-semibold tracking-[-0.01em] transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C10A0E] rounded ${isActive ? 'text-[#C10A0E]' : 'text-[#0C0C0C] hover:text-[#C10A0E]'
+                          }`}
                       >
                         <span>Product</span>
                         <ChevronDown
-                          className={`w-4 h-4 transition-transform duration-200 ${
-                            productDropdownOpen
+                          className={`w-4 h-4 transition-transform duration-200 ${productDropdownOpen
                               ? 'rotate-180 text-[#C10A0E]'
                               : 'text-neutral-500 group-hover:text-[#C10A0E]'
-                          }`}
+                            }`}
                         />
                         {/* Brand-Red Underline Indicator */}
                         <span
-                          className={`absolute -bottom-1 left-0 right-0 h-[3px] bg-[#C10A0E] rounded-full transition-transform duration-250 ease-out origin-center ${
-                            isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
-                          }`}
+                          className={`absolute -bottom-1 left-0 right-0 h-[3px] bg-[#C10A0E] rounded-full transition-transform duration-250 ease-out origin-center ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
+                            }`}
                         />
                       </Link>
 
@@ -222,16 +219,14 @@ export default function Navbar() {
                   <Link
                     key={item.id}
                     to={item.path}
-                    className={`group relative py-2 text-[18px] 2xl:text-[19px] font-semibold tracking-[-0.01em] transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C10A0E] rounded ${
-                      isActive ? 'text-[#C10A0E]' : 'text-[#0C0C0C] hover:text-[#C10A0E]'
-                    }`}
+                    className={`group relative py-2 text-[18px] 2xl:text-[19px] font-semibold tracking-[-0.01em] transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C10A0E] rounded ${isActive ? 'text-[#C10A0E]' : 'text-[#0C0C0C] hover:text-[#C10A0E]'
+                      }`}
                   >
                     <span>{item.name}</span>
                     {/* Brand-Red Underline Indicator */}
                     <span
-                      className={`absolute -bottom-1 left-0 right-0 h-[3px] bg-[#C10A0E] rounded-full transition-transform duration-250 ease-out origin-center ${
-                        isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
-                      }`}
+                      className={`absolute -bottom-1 left-0 right-0 h-[3px] bg-[#C10A0E] rounded-full transition-transform duration-250 ease-out origin-center ${isActive ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'
+                        }`}
                     />
                   </Link>
                 );
@@ -311,11 +306,10 @@ export default function Navbar() {
                   return (
                     <div key={item.id} className="space-y-1">
                       <div
-                        className={`flex items-center justify-between px-4 py-3.5 rounded-xl transition-colors ${
-                          isActive
+                        className={`flex items-center justify-between px-4 py-3.5 rounded-xl transition-colors ${isActive
                             ? 'bg-white text-[#C10A0E] shadow-sm border border-[#E2E8F0]'
                             : 'text-[#0C0C0C] bg-white/70'
-                        }`}
+                          }`}
                       >
                         <Link
                           to={item.path}
@@ -331,9 +325,8 @@ export default function Navbar() {
                           aria-label="Expand products list"
                         >
                           <ChevronDown
-                            className={`w-5 h-5 transition-transform duration-200 ${
-                              mobileProductExpanded ? 'rotate-180 text-[#C10A0E]' : ''
-                            }`}
+                            className={`w-5 h-5 transition-transform duration-200 ${mobileProductExpanded ? 'rotate-180 text-[#C10A0E]' : ''
+                              }`}
                           />
                         </button>
                       </div>
@@ -369,11 +362,10 @@ export default function Navbar() {
                     key={item.id}
                     to={item.path}
                     onClick={() => setMobileMenuOpen(false)}
-                    className={`flex items-center justify-between px-4 py-4 rounded-xl text-[18px] font-semibold transition-colors ${
-                      isActive
+                    className={`flex items-center justify-between px-4 py-4 rounded-xl text-[18px] font-semibold transition-colors ${isActive
                         ? 'bg-white text-[#C10A0E] shadow-sm border border-[#E2E8F0]'
                         : 'text-[#0C0C0C] hover:bg-white/70 hover:text-[#C10A0E]'
-                    }`}
+                      }`}
                   >
                     <span>{item.name}</span>
                     {isActive && <span className="w-2.5 h-2.5 rounded-full bg-[#C10A0E]" />}

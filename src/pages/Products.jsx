@@ -54,7 +54,7 @@ export default function Products() {
           <div className="inline-flex items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-red-200 shadow-sm mb-4">
             <span className="w-2 h-2 rounded-full bg-[#C10A0E] animate-pulse" />
             <span className="text-[11.5px] sm:text-[12px] font-bold tracking-[0.2em] uppercase text-[#C10A0E]">
-              INDUSTRIAL CATALOGUE • 12 PRODUCTS
+              INDUSTRIAL CATALOGUE • {productsCatalogue.length} PRODUCTS
             </span>
           </div>
 

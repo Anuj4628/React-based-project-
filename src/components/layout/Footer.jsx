@@ -327,8 +327,8 @@ export default function Footer() {
                   <p className="font-semibold text-white text-[13.5px] mb-0.5">
                     {companyInfo.primaryAddress.name}
                   </p>
-                  <p>1st Floor, Flat 104, H. No. 65, Abdul Shakoor Apt, Wing A,</p>
-                  <p>Bangalpura, Dandekarwadi, Bhiwandi, Thane, MH – 421302, India</p>
+                  <p>N.K. Compound, Anand Nagar MIDC,</p>
+                  <p>Ambernath (E), MH – 421506, India</p>
                 </address>
               </div>
 

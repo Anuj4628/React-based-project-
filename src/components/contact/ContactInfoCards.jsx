@@ -249,7 +249,7 @@ export default function ContactInfoCards() {
         {/* ------------------------------------------------------------------ */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
           
-          {/* LOCATION CARD 1: REGISTERED OFFICE (BHIWANDI / THANE) */}
+          {/* LOCATION CARD 1: REGISTERED OFFICE (AMBERNATH / THANE) */}
           <div className="group relative rounded-3xl bg-[#FAF0F0]/50 hover:bg-[#FAF0F0] border-2 border-red-100 hover:border-red-300 p-6 sm:p-8 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-5">
@@ -262,22 +262,21 @@ export default function ContactInfoCards() {
                       LOCATION 1 — HEAD OFFICE
                     </span>
                     <h3 className="font-condensed font-extrabold uppercase text-[20px] sm:text-[23px] text-[#0C0C0C] tracking-tight leading-tight">
-                      REGISTERED OFFICE (BHIWANDI / THANE)
+                      REGISTERED OFFICE (AMBERNATH / THANE)
                     </h3>
                   </div>
                 </div>
               </div>
 
-              {/* Complete Address - No Shortening, No Clipping */}
+              {/* Complete Address */}
               <div className="p-4 sm:p-5 bg-white rounded-2xl border border-red-100 mb-4 shadow-xs">
                 <p className="font-bold text-[#0C0C0C] text-[15px] sm:text-[16px] mb-1.5 tracking-tight">
                   MF Industrial Solutions Pvt. Ltd.
                 </p>
                 <address className="not-italic text-[14px] sm:text-[14.5px] leading-relaxed text-slate-700 space-y-0.5">
-                  <p>1st Floor, Flat No. 104, H. No. 65,</p>
-                  <p>Abdul Shakoor Apartment, Wing A,</p>
-                  <p>Bangalpura, Dandekarwadi, Bhiwandi,</p>
-                  <p>District Thane, Maharashtra – 421302, India.</p>
+                  <p>N.K. Compound, Anand Nagar MIDC,</p>
+                  <p>Ambernath (E),</p>
+                  <p>District Thane, Maharashtra – 421506, India.</p>
                 </address>
               </div>
             </div>

@@ -117,18 +117,49 @@ export default function HomeHero() {
               </span>
             </div>
 
-            {/* Extra-Bold Condensed Headline: ALL-WHITE TYPOGRAPHY ACROSS ALL SLIDES */}
-            <h1 className="text-white font-condensed font-extrabold uppercase leading-[0.93] tracking-[-0.015em] mb-2.5 sm:mb-3.5 lg:mb-2.5 xl:mb-4 text-[36px] sm:text-[46px] md:text-[52px] lg:text-[38px] xl:text-[46px] 2xl:text-[54px]">
+            {/* Extra-Bold Condensed Headline */}
+            <h1
+              className={`text-white font-condensed font-extrabold uppercase tracking-[-0.015em] leading-[0.93] text-[36px] sm:text-[46px] md:text-[52px] lg:text-[38px] xl:text-[46px] 2xl:text-[54px] ${
+                currentSlide.categoriesLine
+                  ? 'mb-2 sm:mb-2.5 lg:mb-2 xl:mb-2.5'
+                  : 'mb-2.5 sm:mb-3.5 lg:mb-2.5 xl:mb-4'
+              }`}
+            >
               <span className="block text-white">
                 {currentSlide.headlineLine1}
               </span>
-              <span className="block text-white">
-                {currentSlide.headlineLine2}
-              </span>
+              {currentSlide.headlineLine2 && (
+                <span className="block text-white">
+                  {currentSlide.headlineLine2}
+                </span>
+              )}
+              {currentSlide.headlineAccentLine1 && (
+                <span className="block text-[#FFBE55]">
+                  {currentSlide.headlineAccentLine1}
+                </span>
+              )}
+              {currentSlide.headlineAccentLine2 && (
+                <span className="block text-[#FFBE55]">
+                  {currentSlide.headlineAccentLine2}
+                </span>
+              )}
             </h1>
 
+            {/* Product Categories Highlight Line (when present) */}
+            {currentSlide.categoriesLine && (
+              <p className="text-white/95 font-medium text-[13.5px] sm:text-[14.5px] xl:text-[15.5px] leading-snug border-l-2 border-[#FFBE55] pl-3 mb-2 lg:mb-2 xl:mb-2.5 max-w-lg">
+                {currentSlide.categoriesLine}
+              </p>
+            )}
+
             {/* Slide Description */}
-            <p className="text-white/95 text-[13.5px] sm:text-[14.5px] xl:text-[15.5px] leading-relaxed mb-3.5 sm:mb-4 lg:mb-3.5 xl:mb-5 font-normal max-w-lg">
+            <p
+              className={`text-white/95 font-normal max-w-lg text-[13.5px] sm:text-[14.5px] xl:text-[15.5px] leading-relaxed ${
+                currentSlide.categoriesLine
+                  ? 'mb-3 sm:mb-3.5 lg:mb-2.5 xl:mb-3.5'
+                  : 'mb-3.5 sm:mb-4 lg:mb-3.5 xl:mb-5'
+              }`}
+            >
               {currentSlide.description}
             </p>
 
@@ -242,7 +273,7 @@ export default function HomeHero() {
                 <img
                   src={slide.image}
                   alt={slide.imageAlt}
-                  className="w-full h-full object-cover object-center"
+                  className={`w-full h-full object-cover ${slide.imagePosition || 'object-center'}`}
                   loading={idx === 0 ? 'eager' : 'lazy'}
                 />
                 {/* Subtle vignette/contrast overlay */}

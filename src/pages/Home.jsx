@@ -4,6 +4,7 @@ import { seoRoutes, generateOrganizationSchema } from '@/utils/seoConfig';
 import HomeHero from '@/components/home/HomeHero';
 import CompanyIntro from '@/components/home/CompanyIntro';
 import ProductsSection from '@/components/home/ProductsSection';
+import ServiceAreasSection from '@/components/home/ServiceAreasSection';
 import WhyChooseUs from '@/components/home/WhyChooseUs';
 import WhyGalvanizingSection from '@/components/home/WhyGalvanizingSection';
 import IndustriesSection from '@/components/home/IndustriesSection';
@@ -22,6 +23,7 @@ export default function Home() {
       <HomeHero />
       <CompanyIntro />
       <ProductsSection />
+      <ServiceAreasSection />
       <WhyChooseUs />
       <WhyGalvanizingSection />
       <IndustriesSection />

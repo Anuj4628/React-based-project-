@@ -1,8 +1,9 @@
 /**
  * Master Product Catalogue Data - MF Industrial Solutions
- * 12 Verified Industrial Products & Fabricated Components
- * Reordered per client specification:
- * 1. Puddle Flange, 2. Bracket, 3. Reducer, 4. Grating, 5. Nut Bolt, and then the rest.
+ * 8 Verified Industrial Products & Fabricated Components
+ * Order:
+ * 1. Puddle Flange, 2. Bracket, 3. Grating, 4. Pipe,
+ * 5. Angle, 6. Base Plate, 7. Earthing Patti, 8. Steel Frame
  */
 export const productsCatalogue = [
   {
@@ -95,50 +96,6 @@ export const productsCatalogue = [
   },
   {
     id: '03',
-    name: 'Reducer',
-    slug: 'reducer',
-    category: 'Industrial Pipe Fittings',
-    image: '/images/products/product-galvanized-reducer.webp',
-    imageAlt: 'Concentric and eccentric hot-dip galvanized industrial pipe reducers',
-    shortDescription:
-      'Concentric and eccentric hot-dip galvanized steel pipe reducers engineered for smooth diameter transitions and flow optimization in industrial piping.',
-    heroIntro:
-      'Designed to transition pipe diameters smoothly while maintaining pressure integrity, our galvanized pipe reducers prevent cavitation and pressure loss in industrial piping networks.',
-    overview: [
-      'Pipe reducers are specialized fittings engineered to join pipes of different nominal diameters. They are vital components for adjusting flow velocities, adapting to equipment nozzle sizes, and optimizing fluid dynamics throughout a distribution system.',
-      'Available in concentric configurations (where the center lines of both ends align) and eccentric configurations (where one side remains flat to prevent vapor accumulation in horizontal lines), each reducer is fabricated from seamless or welded steel pipe stock.',
-      'Hot-dip galvanizing covers both the interior bore and exterior body with a continuous zinc barrier, shielding the transition cone from fluid erosion and corrosive industrial ambient environments.',
-    ],
-    keyFeatures: [
-      'Available in Concentric and Eccentric configurations for versatile piping layouts',
-      'Smooth tapered conical profile minimizing fluid turbulence and pressure loss',
-      'Uniform wall thickness throughout the transition zone for high pressure ratings',
-      'Precision beveled ends ready for immediate butt-welding into pipelines',
-      'Comprehensive hot-dip galvanized zinc protection across all surfaces',
-    ],
-    applications: [
-      'Pump suction and discharge nozzle diameter transitions',
-      'Industrial process pipelines carrying liquids, gases, and steam',
-      'Horizontal pipeline runs requiring eccentric flat-bottom transitions',
-      'Water treatment plant header lines and filtration manifolds',
-      'HVAC hydronic supply and return riser diameter reductions',
-    ],
-    specifications: [
-      { label: 'Reducer Styles', value: 'Concentric Reducers & Eccentric Reducers' },
-      { label: 'End Connections', value: 'Butt-Weld (BW) beveled ends / Socket Weld / Threaded' },
-      { label: 'Diameter Transition', value: 'Large End Diameter to Small End Diameter per project schedule' },
-      { label: 'Wall Thickness', value: 'Available in standard and heavy-gauge schedules on enquiry' },
-      { label: 'Surface Coating', value: 'Hot-Dip Galvanized zinc protection' },
-      { label: 'Technical Specifications', value: 'Supplied across standard nominal pipe sizes (NPS) on enquiry' },
-    ],
-    seo: {
-      title: 'Galvanized Pipe Reducers (Concentric & Eccentric) | MF Industrial Solutions',
-      description:
-        'Industrial hot-dip galvanized concentric and eccentric pipe reducers. Engineered for smooth diameter transitions in industrial fluid and utility piping.',
-    },
-  },
-  {
-    id: '04',
     name: 'Grating',
     slug: 'grating',
     category: 'Flooring & Walkway Systems',
@@ -182,227 +139,7 @@ export const productsCatalogue = [
     },
   },
   {
-    id: '05',
-    name: 'Nut Bolt',
-    slug: 'nut-bolt',
-    category: 'Structural Fastener Assemblies',
-    image: '/images/products/product-galvanized-nut-bolt.webp',
-    imageAlt: 'Hot-dip galvanized structural hexagonal bolts with matching hex nuts and washers',
-    shortDescription:
-      'Heavy-duty hot-dip galvanized hexagonal structural bolts paired with matching hex nuts and washers for rigid steel framework and mechanical assemblies.',
-    heroIntro:
-      'Engineered for maximum tensile and shear strength, our galvanized structural nut and bolt assemblies ensure rigid, vibration-resistant fastening in structural steel framing and industrial machinery.',
-    overview: [
-      'Nut and bolt assemblies form the backbone of modern structural steel erection and mechanical assembly. Comprising high-tensile hexagonal head bolts paired with precision-tapped heavy hex nuts and hardened flat washers, these fasteners clamp steel members together with predictable preload.',
-      'Manufactured through cold-heading or hot-forging with precision-rolled threads, each bolt is hot-dip galvanized to safeguard the threads and shank against rust while maintaining free-spinning nut engagement.',
-      'These structural fasteners are extensively used in building steel frames, bridge construction, heavy equipment assembly, and industrial pipeline supports.',
-    ],
-    keyFeatures: [
-      'Heavy hexagonal bolt head and nut design providing solid wrench gripping',
-      'Clean, uniform external and internal threads ensuring smooth site assembly',
-      'Hot-dip galvanized protective coating for lasting atmospheric resistance',
-      'High shear and tensile strength for primary structural connections',
-      'Supplied as complete matched sets with heavy hex nuts and circular washers',
-    ],
-    applications: [
-      'Structural steel framing, beam-to-column connections, and trusses',
-      'Heavy industrial machinery mounting and foundation anchor assemblies',
-      'Bridge girders, highway sound barriers, and overhead gantry cranes',
-      'Transmission tower erection and telecommunication mast bolting',
-      'Equipment support skids and modular steel skid fabrication',
-    ],
-    specifications: [
-      { label: 'Product Type', value: 'Heavy Hex Structural Bolts with Matching Hex Nuts & Washers' },
-      { label: 'Thread Geometry', value: 'Metric Coarse and Imperial Unified threads per requirement' },
-      { label: 'Length & Diameter Range', value: 'Standard industrial range available on enquiry' },
-      { label: 'Protective Finish', value: 'Hot-Dip Galvanized / Electro-Galvanized' },
-      { label: 'Fastener Set', value: 'Supplied complete with 1 Bolt + 1 Nut + 2 Washers per set' },
-      { label: 'Technical Specifications', value: 'Manufactured to project specifications with batch test reports' },
-    ],
-    seo: {
-      title: 'Galvanized Structural Nuts & Bolts | MF Industrial Solutions',
-      description:
-        'Heavy-duty hot-dip galvanized hexagonal nuts and bolts. Engineered for structural steel erection, industrial framework, and mechanical machinery fastening.',
-    },
-  },
-  {
-    id: '06',
-    name: 'Stud Bolt',
-    slug: 'stud-bolt',
-    category: 'Industrial Threaded Fasteners',
-    image: '/images/products/product-galvanized-stud-bolt.webp',
-    imageAlt: 'Hot-dip galvanized industrial continuously threaded stud bolts',
-    shortDescription:
-      'Precision-threaded continuous and double-ended galvanized stud bolts engineered for high-pressure pipe flanges, structural connections, and machinery tie-downs.',
-    heroIntro:
-      'Manufactured for critical flange connections and high-stress industrial assemblies, our galvanized stud bolts offer accurate thread engagement and dependable clamping force under cyclic thermal loads.',
-    overview: [
-      'Stud bolts are continuously threaded or double-ended threaded fasteners designed primarily for flanged piping connections, pressure vessel covers, and structural machinery anchorages. Unlike standard bolts with integral heads, stud bolts receive nuts on both ends, allowing uniform tensile loading and simplified disassembly.',
-      'Precision roll-threaded to ensure high fatigue resistance and thread profile accuracy, each stud is galvanized to provide sacrificial zinc protection against atmospheric and chemical corrosion.',
-      'Our stud bolts provide reliable joint integrity across oil, gas, power generation, water transmission, and general engineering installations.',
-    ],
-    keyFeatures: [
-      'High-accuracy unified roll threads ensuring smooth nut engagement',
-      'Uniform clamping force across high-pressure flanged joints',
-      'Hot-dip galvanized or zinc electroplated finish for corrosion defense',
-      'High tensile strength suitable for high-pressure and high-temperature services',
-      'Chamfered end points facilitating quick alignment and thread starting',
-    ],
-    applications: [
-      'High-pressure piping flange joints and valve bonnet connections',
-      'Pressure vessels, heat exchangers, and boiler manifold assemblies',
-      'Structural steel column base plate anchorages',
-      'Heavy machinery foundation tie-down installations',
-      'Water utility pipelines and pump station connections',
-    ],
-    specifications: [
-      { label: 'Reference Sample Size', value: '1 inch Diameter × 165 mm (L) (Sample Dimension)' },
-      { label: 'Threading Style', value: 'Continuous full-thread or double-ended per requirement' },
-      { label: 'Diameter Range', value: 'Standard metric & imperial sizes available on enquiry' },
-      { label: 'Complementary Hardware', value: 'Supplied with matching heavy hex nuts and flat washers' },
-      { label: 'Surface Protection', value: 'Hot-Dip Galvanized / Electro-Galvanized' },
-      { label: 'Technical Specifications', value: 'Supplied to project specifications with material test reports' },
-    ],
-    seo: {
-      title: 'Galvanized Stud Bolts & Fasteners | MF Industrial Solutions',
-      description:
-        'High-tensile hot-dip galvanized stud bolts for industrial pipe flanges, pressure vessels, and structural connections. Available in custom lengths and diameters.',
-    },
-  },
-  {
-    id: '07',
-    name: 'Tee',
-    slug: 'tee',
-    category: 'Industrial Pipe Fittings',
-    image: '/images/products/product-galvanized-tee.webp',
-    imageAlt: 'Galvanized steel pipe fitting tee with equal and reducing branch openings',
-    shortDescription:
-      'Heavy-duty galvanized steel pipe fitting tees engineered for clean 90-degree branch connections in industrial piping, distribution lines, and fluid networks.',
-    heroIntro:
-      'Precision-formed for streamlined flow division and robust mechanical strength, our galvanized pipe tees ensure leak-free branch piping across industrial fluid and utility conveyance systems.',
-    overview: [
-      'Pipe fitting tees are three-way industrial fittings featuring one perpendicular branch opening at 90 degrees to the main pipe run. They are utilized to combine or divide fluid flow within a piping network while maintaining pressure integrity.',
-      'Available in equal tee (identical run and branch diameters) and reducing tee configurations, these fittings are engineered from high-grade steel with smooth interior flow contours that minimize turbulence and pressure drop.',
-      'Hot-dip galvanized coating ensures comprehensive protection across both interior and exterior surfaces, preventing premature erosion-corrosion in utility lines, firefighting mains, and industrial cooling loops.',
-    ],
-    keyFeatures: [
-      'Smooth internal contour reducing fluid turbulence and head loss',
-      'Precision square cut ends compatible with butt-welding or threading',
-      'Heavy wall thickness designed for high internal working pressures',
-      'Complete hot-dip galvanized protective layer inside and outside',
-      'Dimensional symmetry ensuring balanced flow distribution',
-    ],
-    applications: [
-      'Industrial process piping and cooling water circulation networks',
-      'Fire protection sprinkler systems and hydrant mains',
-      'Compressed air distribution and utility supply headers',
-      'Oil, gas, and petrochemical auxiliary piping systems',
-      'Water treatment plants and municipal infrastructure pipelines',
-    ],
-    specifications: [
-      { label: 'Product Type', value: 'Equal & Reducing Pipe Tees' },
-      { label: 'End Connections', value: 'Butt-Weld (BW) / Threaded / Flanged per project requirement' },
-      { label: 'Angle of Branch', value: '90° perpendicular branch connection' },
-      { label: 'Protective Finish', value: 'Hot-Dip Galvanized zinc coating' },
-      { label: 'Pressure Rating', value: 'Manufactured to suit standard and heavy-wall industrial piping' },
-      { label: 'Technical Specifications', value: 'Available in standard nominal pipe sizes (NPS) on enquiry' },
-    ],
-    seo: {
-      title: 'Galvanized Steel Pipe Tees | MF Industrial Solutions',
-      description:
-        'Industrial hot-dip galvanized pipe fitting tees for equal and reducing 90-degree branch connections. Built for fluid distribution and structural piping.',
-    },
-  },
-  {
-    id: '08',
-    name: 'Elbow',
-    slug: 'elbow',
-    category: 'Industrial Pipe Fittings',
-    image: '/images/products/product-galvanized-elbow.webp',
-    imageAlt: 'Hot-dip galvanized 90 degree and 45 degree industrial pipe elbows',
-    shortDescription:
-      'Heavy-gauge hot-dip galvanized pipe elbows precision-formed for seamless direction changes in high-pressure industrial piping and fluid networks.',
-    heroIntro:
-      'Engineered for smooth directional transition with minimal pressure drop, our galvanized pipe elbows provide robust, leak-free performance in high-pressure industrial fluid networks.',
-    overview: [
-      'Pipe elbows are essential pipe fittings utilized to alter the direction of fluid flow within a piping system, typically at standard angles of 90 degrees or 45 degrees. They are fabricated with controlled bend radii (long radius or short radius) to optimize flow dynamics and reduce line resistance.',
-      'Manufactured from heavy-gauge carbon steel pipe stock, each elbow undergoes rigorous dimensional inspection to verify roundness, wall thickness uniformity, and end bevel accuracy.',
-      'A dense, metallurgically bonded hot-dip galvanized zinc layer shields both the interior bore and outer body, resisting erosion from moving fluids and external corrosion from atmospheric humidity.',
-    ],
-    keyFeatures: [
-      'Available in standard 90° and 45° configurations (Long Radius & Short Radius)',
-      'Smooth internal surface minimizing flow resistance and erosion wear',
-      'Accurate end preparation (beveled for butt-welding or precision-threaded)',
-      'High resistance to internal hydrostatic pressure and water hammer shocks',
-      'Complete hot-dip galvanized zinc protection inside and outside',
-    ],
-    applications: [
-      'High-pressure chemical and petrochemical processing pipelines',
-      'Industrial utility piping, chilled water lines, and steam condensate return',
-      'Fire protection piping and municipal water supply networks',
-      'Pneumatic bulk material handling and compressed gas systems',
-      'HVAC hydronic distribution and boiler room header piping',
-    ],
-    specifications: [
-      { label: 'Bend Angles', value: '90° & 45° Pipe Elbows (Long Radius & Short Radius)' },
-      { label: 'Connection Styles', value: 'Butt-Weld (BW) / Threaded / Flanged per project requirement' },
-      { label: 'Wall Schedules', value: 'Standard, Extra Strong, and custom heavy schedules available' },
-      { label: 'Protective Finish', value: 'Hot-Dip Galvanized' },
-      { label: 'Inspection Standards', value: 'Dimensional accuracy and ovality checked prior to delivery' },
-      { label: 'Technical Specifications', value: 'Supplied across standard nominal pipe sizes (NPS) on enquiry' },
-    ],
-    seo: {
-      title: 'Galvanized Pipe Elbows (90° & 45°) | MF Industrial Solutions',
-      description:
-        'Precision-formed hot-dip galvanized 90-degree and 45-degree pipe elbows. Engineered for fluid networks, process lines, and industrial utility piping.',
-    },
-  },
-  {
-    id: '09',
-    name: 'Angle',
-    slug: 'angle',
-    category: 'Structural Steel Sections',
-    image: '/images/products/product-galvanized-angle.webp',
-    imageAlt: 'Hot-dip galvanized structural steel equal and unequal angle profiles',
-    shortDescription:
-      'High-strength hot-dip galvanized structural steel angle profiles engineered for framework, industrial bracing, towers, and heavy structural assemblies.',
-    heroIntro:
-      'Engineered for structural rigidity and dependable load-bearing performance, our galvanized steel angles provide superior corrosion protection across demanding infrastructure and mechanical installations.',
-    overview: [
-      'Industrial steel angles (L-profiles) are fundamental structural components manufactured from quality structural steel and finished with a robust hot-dip galvanized zinc coating. The 90-degree angular geometry provides exceptional resistance to bending and torsional stresses across multi-directional load paths.',
-      'Our galvanized angles are available in both equal-leg and unequal-leg configurations, suitable for precision bolting, modular welding, and direct site erection. The metallurgically bonded zinc layer protects internal and external surfaces against atmospheric corrosion, moisture, and chemical exposure in outdoor and industrial environments.',
-      'Whether utilized in power transmission towers, equipment support skids, or building frameworks, these angles deliver long service life with minimal maintenance overhead.',
-    ],
-    keyFeatures: [
-      'High tensile and yield strength for heavy structural load resistance',
-      'Accurate 90° angular profile with clean, square cut ends',
-      'Uniform hot-dip galvanized zinc coating for comprehensive rust prevention',
-      'Excellent weldability and drilling suitability for fast on-site erection',
-      'Available in standard commercial lengths and customized cut-to-length sizes',
-    ],
-    applications: [
-      'Transmission line towers and substation structural frameworks',
-      'Industrial equipment support structures and machinery bases',
-      'Factory shed trusses, purlins, and wall girts',
-      'Solar racking and photovoltaic mounting structures',
-      'Architectural lintels, bracing brackets, and platform supports',
-    ],
-    specifications: [
-      { label: 'Reference Sample Size', value: '65 × 65 × 6 mm × 600 mm (L) (Sample Dimension)' },
-      { label: 'Profile Configurations', value: 'Equal & Unequal Angle Sections' },
-      { label: 'Length Options', value: 'Standard 6m / Custom cut-to-length per drawing' },
-      { label: 'Surface Finish', value: 'Hot-Dip Galvanized / Self-Colour available on enquiry' },
-      { label: 'Fabrication Services', value: 'Precision cutting, punching, and slotted drilling available' },
-      { label: 'Technical Specifications', value: 'Manufactured to project drawings and client specifications' },
-    ],
-    seo: {
-      title: 'Galvanized Steel Angle | MF Industrial Solutions',
-      description:
-        'Explore industrial hot-dip galvanized steel angle profiles. Engineered for structural framework, equipment skids, and infrastructure support with superior corrosion resistance.',
-    },
-  },
-  {
-    id: '10',
+    id: '04',
     name: 'Pipe',
     slug: 'pipe',
     category: 'Hollow Sections & Piping',
@@ -446,51 +183,139 @@ export const productsCatalogue = [
     },
   },
   {
-    id: '11',
-    name: 'Hub Plate',
-    slug: 'hub-plate',
-    category: 'Precision Fabricated Plates',
-    image: '/images/products/product-galvanized-hub-plate.webp',
-    imageAlt: 'Precision CNC-drilled circular galvanized steel hub plate with central bore',
+    id: '05',
+    name: 'Angle',
+    slug: 'angle',
+    category: 'Structural Steel Sections',
+    image: '/images/products/product-galvanized-angle.webp',
+    imageAlt: 'Hot-dip galvanized structural steel equal and unequal angle profiles',
     shortDescription:
-      'Heavy-duty precision-profiled circular steel hub plates with central bore and perimeter bolt patterns for rotating machinery, hubs, and mechanical mounts.',
+      'High-strength hot-dip galvanized structural steel angle profiles engineered for framework, industrial bracing, towers, and heavy structural assemblies.',
     heroIntro:
-      'Profiled with high-definition cutting and CNC radial drilling, our galvanized circular hub plates provide exact dimensional tolerances for heavy machinery, wind turbine hubs, and mechanical drive assemblies.',
+      'Engineered for structural rigidity and dependable load-bearing performance, our galvanized steel angles provide superior corrosion protection across demanding infrastructure and mechanical installations.',
     overview: [
-      'Industrial hub plates are circular structural steel components designed to distribute concentrated mechanical loads and rotational forces evenly across equipment interfaces. Produced from heavy structural steel plates, each hub plate undergoes precise profiling to maintain circularity and face flatness.',
-      'Central bores and pitch circle diameter (PCD) bolt holes are drilled with high-accuracy CNC machinery, ensuring seamless alignment with companion shafts, bearings, and flanges during mechanical assembly.',
-      'The hot-dip galvanized finish provides long-term corrosion resistance for components installed in outdoor mechanical assemblies, offshore machinery, and mining installations.',
+      'Industrial steel angles (L-profiles) are fundamental structural components manufactured from quality structural steel and finished with a robust hot-dip galvanized zinc coating. The 90-degree angular geometry provides exceptional resistance to bending and torsional stresses across multi-directional load paths.',
+      'Our galvanized angles are available in both equal-leg and unequal-leg configurations, suitable for precision bolting, modular welding, and direct site erection. The metallurgically bonded zinc layer protects internal and external surfaces against atmospheric corrosion, moisture, and chemical exposure in outdoor and industrial environments.',
+      'Whether utilized in power transmission towers, equipment support skids, or building frameworks, these angles deliver long service life with minimal maintenance overhead.',
     ],
     keyFeatures: [
-      'High-accuracy CNC drilled pitch circle diameter (PCD) bolt holes',
-      'Precision machined central bore for accurate shaft and bearing alignment',
-      'Heavy plate construction preventing deflection under high mechanical torque',
-      'Hot-dip galvanized protection against harsh outdoor and industrial exposure',
-      'Fully deburred edges and smooth planar contact faces',
+      'High tensile and yield strength for heavy structural load resistance',
+      'Accurate 90° angular profile with clean, square cut ends',
+      'Uniform hot-dip galvanized zinc coating for comprehensive rust prevention',
+      'Excellent weldability and drilling suitability for fast on-site erection',
+      'Available in standard commercial lengths and customized cut-to-length sizes',
     ],
     applications: [
-      'Heavy industrial machinery and rotating equipment hubs',
-      'Wind turbine hub assemblies and structural drive connections',
-      'Agricultural and earthmoving equipment chassis mounts',
-      'Cable drum end flanges and winch spool plates',
-      'Large structural pipe capping and pressure vessel blind covers',
+      'Transmission line towers and substation structural frameworks',
+      'Industrial equipment support structures and machinery bases',
+      'Factory shed trusses, purlins, and wall girts',
+      'Solar racking and photovoltaic mounting structures',
+      'Architectural lintels, bracing brackets, and platform supports',
     ],
     specifications: [
-      { label: 'Reference Sample Size', value: '1200 mm Diameter (Sample Dimension)' },
-      { label: 'Plate Thickness', value: 'Custom plate thickness per engineering drawing' },
-      { label: 'Bore & PCD Geometry', value: 'Precision CNC drilled to specified bolt hole count and pitch circle' },
-      { label: 'Protective Finish', value: 'Hot-Dip Galvanized / Machined bare faces on request' },
-      { label: 'Material Grade', value: 'Structural steel grades supplied with test verification' },
-      { label: 'Technical Specifications', value: 'Manufactured strictly to client CAD drawings and tolerances' },
+      { label: 'Reference Sample Size', value: '65 × 65 × 6 mm × 600 mm (L) (Sample Dimension)' },
+      { label: 'Profile Configurations', value: 'Equal & Unequal Angle Sections' },
+      { label: 'Length Options', value: 'Standard 6m / Custom cut-to-length per drawing' },
+      { label: 'Surface Finish', value: 'Hot-Dip Galvanized / Self-Colour available on enquiry' },
+      { label: 'Fabrication Services', value: 'Precision cutting, punching, and slotted drilling available' },
+      { label: 'Technical Specifications', value: 'Manufactured to project drawings and client specifications' },
     ],
     seo: {
-      title: 'Industrial Circular Steel Hub Plates | MF Industrial Solutions',
+      title: 'Galvanized Steel Angle | MF Industrial Solutions',
       description:
-        'Custom profiled and CNC-drilled galvanized circular steel hub plates. Designed for heavy machinery, rotating equipment, and structural mounting applications.',
+        'Explore industrial hot-dip galvanized steel angle profiles. Engineered for structural framework, equipment skids, and infrastructure support with superior corrosion resistance.',
     },
   },
   {
-    id: '12',
+    id: '06',
+    name: 'Base Plate',
+    slug: 'base-plate',
+    category: 'Structural Steel & Plate Cutting',
+    image: '/images/products/product-galvanized-base-plate.webp',
+    imageAlt: 'Precision-cut square steel base plates with four corner anchor bolt holes stacked neatly',
+    shortDescription:
+      'Precision-cut and drilled steel base plates fabricated for structural column foundations, industrial machinery mounting, and heavy anchor bolt assemblies.',
+    heroIntro:
+      'Engineered to transfer structural loads safely into concrete foundations and pedestals, our fabricated base plates combine accurate plate cutting, clean bolt-hole drilling, and dependable hot-dip galvanized or raw finishes.',
+    overview: [
+      'A steel base plate is a heavy-duty structural foundation plate fitted beneath steel columns, support posts, stanchions, and machinery frames to distribute axial loads evenly over concrete piers and footings. Proper load transfer through a flat, accurately cut base plate prevents localized concrete crushing and preserves structural alignment.',
+      'We fabricate structural base plates using precision plate cutting and CNC/radial drilling to achieve accurate outer dimensions, clean square or chamfered edges, and aligned anchor bolt hole patterns. Plates can be supplied with standard four-hole corner patterns, multi-bolt perimeter layouts, or slotted adjustment holes according to project requirements.',
+      'Available across multiple thicknesses and plate sizes as per client structural drawings, base plates can be supplied in mild steel for site welding or finished with hot-dip galvanizing for superior corrosion resistance in outdoor, coastal, and industrial environments.',
+    ],
+    keyFeatures: [
+      'Precision plate cutting with flat seating surfaces for uniform load distribution on concrete foundations',
+      'Accurately drilled circular or slotted anchor bolt holes matching client pitch patterns and tolerances',
+      'Available in heavy structural steel plate thicknesses and custom square or rectangular profiles',
+      'Smooth deburred edges and clean surface preparation ready for column welding or bolt assembly',
+      'Optional hot-dip galvanized zinc coating for long-term corrosion protection in outdoor installations',
+    ],
+    applications: [
+      'Structural steel building columns, shed stanchions, and pre-engineered building (PEB) foundations',
+      'Industrial pipe racks, equipment skids, and heavy machinery anchor pedestals',
+      'Solar mounting structures, telecom masts, lighting poles, and highway gantry supports',
+      'Mezzanine platforms, handrail posts, staircase stringers, and conveyor leg supports',
+      'Warehouse racking foundations and bridge or utility support bearings',
+    ],
+    specifications: [
+      { label: 'Product Type', value: 'Precision-Cut & Drilled Structural Steel Base Plate' },
+      { label: 'Material & Fabrication', value: 'Structural Mild Steel Plate — Precision Cut, Deburred & Drilled' },
+      { label: 'Available Sizes & Thickness', value: 'Manufactured in custom dimensions and plate thicknesses as per client drawings' },
+      { label: 'Hole Configuration', value: 'Custom anchor bolt hole diameters, counts, and pitch patterns on enquiry' },
+      { label: 'Surface Finish', value: 'Self-Color / Mill Finish or Hot-Dip Galvanized Zinc Coating' },
+      { label: 'Customization', value: 'Custom shapes, gusset slots, and center cutouts fabricated to project requirements' },
+    ],
+    seo: {
+      title: 'Structural Steel Base Plates (Cut & Drilled) | MF Industrial Solutions',
+      description:
+        'Precision-cut and drilled steel base plates manufactured to client drawings for structural columns, machinery mounting, and galvanized foundation assemblies.',
+    },
+  },
+  {
+    id: '07',
+    name: 'Earthing Patti',
+    slug: 'earthing-patti',
+    category: 'Electrical Grounding Solutions',
+    image: '/images/products/product-galvanized-earthing-patti.webp',
+    imageAlt: 'Bundled galvanized steel earthing patti flat strips for industrial electrical grounding systems',
+    shortDescription:
+      'High-durability galvanized steel flat strips (earthing patti) designed for reliable electrical grounding networks, earthing grids, and lightning protection systems.',
+    heroIntro:
+      'Manufactured to provide a safe, low-resistance path for fault and surge currents into the earth, our galvanized earthing patti (GI earthing strips) protect electrical infrastructure, substations, and industrial facilities.',
+    overview: [
+      'Earthing patti, also known as galvanized iron (GI) earthing flat or grounding strip, is a continuous flat steel conductor used to interconnect electrical equipment enclosures, transformer neutrals, earth pits, and lightning arrestors. It ensures rapid dissipation of fault currents, static charges, and lightning surges safely to the ground.',
+      'Our earthing patti is produced from quality steel flat sections with smooth edges and consistent cross-sectional dimensions, followed by hot-dip galvanizing to form a tightly bonded protective zinc layer. This zinc coating shields the strip from soil acidity, moisture, and underground electrochemical corrosion.',
+      'Supplied in manageable bundles or cut-to-length flat bars—and available with pre-punched joining holes, bends, or custom fabrication as per site layouts—our earthing strips integrate seamlessly into industrial, commercial, and infrastructure grounding grids.',
+    ],
+    keyFeatures: [
+      'Consistent flat cross-section providing dependable electrical fault current carrying path',
+      'Hot-dip galvanized zinc coating protecting buried and exposed strips against soil and weather corrosion',
+      'Smooth burr-free edges for safe handling during trench laying, bending, and clamp bolting',
+      'Available in bundled coils or straight flat lengths with optional punched bolting holes',
+      'Custom widths, thicknesses, and fabricated earthing links prepared to project specifications',
+    ],
+    applications: [
+      'Electrical substations, switchyards, transformer yards, and DG set grounding networks',
+      'Industrial manufacturing plants, process machinery frames, and motor control center (MCC) panels',
+      'Building lightning protection systems (LPS), rooftop air terminals, and down conductors',
+      'Solar power plants, inverter stations, telecom towers, and commercial facility earthing pits',
+      'Cable tray bonding, structural steel earthing continuity, and petrochemical grounding grids',
+    ],
+    specifications: [
+      { label: 'Product Type', value: 'Galvanized Steel Earthing Patti / Flat Grounding Strip' },
+      { label: 'Material & Coating', value: 'Mild Steel Flat Bar finished with Hot-Dip Galvanized Zinc Coating' },
+      { label: 'Available Sizes & Thickness', value: 'Supplied in custom widths, thicknesses, and bundle/bar lengths on enquiry' },
+      { label: 'Supply Form', value: 'Folded Bundles, Coils, or Straight Cut-to-Length Strips' },
+      { label: 'Fabrication Options', value: 'Pre-punched connection holes, riser bends, and custom links per project requirement' },
+      { label: 'Technical Specifications', value: 'Supplied strictly according to electrical contractor BOM and project specs' },
+    ],
+    seo: {
+      title: 'Galvanized Earthing Patti (GI Grounding Strips) | MF Industrial Solutions',
+      description:
+        'Hot-dip galvanized earthing patti and flat steel grounding strips for electrical earthing grids, substations, lightning protection, and industrial installations.',
+    },
+  },
+  {
+    id: '08',
     name: 'Steel Frame',
     slug: 'steel-frame',
     category: 'Custom Fabricated Framework',

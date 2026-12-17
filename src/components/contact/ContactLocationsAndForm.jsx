@@ -32,19 +32,18 @@ const locationsData = [
     id: 'primary',
     tag: 'REGISTERED OFFICE',
     companyName: 'MF Industrial Solutions Pvt. Ltd.',
-    shortTitle: 'Registered Office (Bhiwandi / Thane)',
+    shortTitle: 'Registered Office (Ambernath / Thane)',
     completeAddress:
-      '1st Floor, Flat No. 104, H. No. 65, Abdul Shakoor Apartment, Wing A, Bangalpura, Dandekarwadi, Bhiwandi, District Thane, Maharashtra – 421302, India.',
+      'N.K. Compound, Anand Nagar MIDC, Ambernath (E), District Thane, Maharashtra – 421506, India.',
     addressLines: [
-      '1st Floor, Flat No. 104, H. No. 65,',
-      'Abdul Shakoor Apartment, Wing A,',
-      'Bangalpura, Dandekarwadi, Bhiwandi,',
-      'District Thane, Maharashtra – 421302, India.',
+      'N.K. Compound, Anand Nagar MIDC,',
+      'Ambernath (E),',
+      'District Thane, Maharashtra – 421506, India.',
     ],
     hours: 'Monday – Saturday: 9:00 AM – 7:00 PM IST',
     googleMapsUrl: companyInfo.primaryAddress.googleMapsUrl,
     embedUrl:
-      'https://maps.google.com/maps?q=Abdul+Shakoor+Apartment,+Bangalpura,+Dandekarwadi,+Bhiwandi,+Maharashtra+421302&t=&z=15&ie=UTF8&iwloc=&output=embed',
+      'https://maps.google.com/maps?q=N.K.+Compound,+Anand+Nagar+MIDC,+Ambernath+East,+Maharashtra+421506&t=&z=15&ie=UTF8&iwloc=&output=embed',
   },
   {
     id: 'pune',

@@ -1,7 +1,7 @@
 /**
  * Master Data for MF Industrial Solutions "Our Products" Section (Home Page)
- * Synchronized with Product Navigation Dropdown:
- * 1. Puddle Flange, 2. Bracket, 3. Grating, 4. Angle, 5. Pipe, 6. Steel Frame
+ * 1. Puddle Flange, 2. Bracket, 3. Grating, 4. Pipe,
+ * 5. Angle, 6. Base Plate, 7. Earthing Patti, 8. Steel Frame
  */
 export const productsData = [
   {
@@ -38,20 +38,9 @@ export const productsData = [
     imageAlt: 'Heavy-duty welded galvanized steel bar grating panel for industrial walkways',
   },
   {
-    id: 'galvanized-angle',
-    slug: 'angle',
-    number: '04',
-    category: 'STRUCTURAL SECTIONS',
-    title: 'Angle',
-    description:
-      'High-strength hot-dip galvanized structural steel angle profiles engineered for framework, industrial bracing, towers, and heavy structural assemblies.',
-    image: '/images/products/product-galvanized-angle.webp',
-    imageAlt: 'Hot-dip galvanized structural steel equal and unequal angle profiles',
-  },
-  {
     id: 'galvanized-pipe',
     slug: 'pipe',
-    number: '05',
+    number: '04',
     category: 'HOLLOW SECTIONS',
     title: 'Pipe',
     description:
@@ -60,9 +49,42 @@ export const productsData = [
     imageAlt: 'Hot-dip galvanized circular hollow steel pipes with clean cut ends',
   },
   {
+    id: 'galvanized-angle',
+    slug: 'angle',
+    number: '05',
+    category: 'STRUCTURAL SECTIONS',
+    title: 'Angle',
+    description:
+      'High-strength hot-dip galvanized structural steel angle profiles engineered for framework, industrial bracing, towers, and heavy structural assemblies.',
+    image: '/images/products/product-galvanized-angle.webp',
+    imageAlt: 'Hot-dip galvanized structural steel equal and unequal angle profiles',
+  },
+  {
+    id: 'galvanized-base-plate',
+    slug: 'base-plate',
+    number: '06',
+    category: 'STRUCTURAL BASE PLATES',
+    title: 'Base Plate',
+    description:
+      'Precision-cut and drilled mild steel and galvanized base plates engineered for heavy structural column foundations, machinery mounting, and anchor connections.',
+    image: '/images/products/product-galvanized-base-plate.webp',
+    imageAlt: 'Precision-cut square steel base plates with four corner anchor bolt holes stacked neatly',
+  },
+  {
+    id: 'galvanized-earthing-patti',
+    slug: 'earthing-patti',
+    number: '07',
+    category: 'ELECTRICAL GROUNDING',
+    title: 'Earthing Patti',
+    description:
+      'Durable galvanized iron and steel flat earthing strips (earthing patti) manufactured for dependable electrical grounding networks, substations, and lightning protection.',
+    image: '/images/products/product-galvanized-earthing-patti.webp',
+    imageAlt: 'Bundled galvanized steel earthing patti flat strips for industrial electrical grounding systems',
+  },
+  {
     id: 'galvanized-steel-frame',
     slug: 'steel-frame',
-    number: '06',
+    number: '08',
     category: 'FABRICATED FRAMEWORK',
     title: 'Steel Frame',
     description:
