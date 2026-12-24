@@ -92,4 +92,15 @@ export const productsData = [
     image: '/images/products/product-galvanized-steel-frame.webp',
     imageAlt: 'Custom fabricated galvanized structural steel modular framework with base plates',
   },
+  {
+    id: 'shot-blasting',
+    slug: 'shot-blasting',
+    number: '09',
+    category: 'SURFACE PREPARATION',
+    title: 'Shot Blasting',
+    description:
+      'Abrasive shot blasting for steel pipes, plates, and fabricated assemblies to strip rust, mill scale, and weld slag for durable coating readiness.',
+    image: '/images/products/product-galvanized-shot-blasting.webp',
+    imageAlt: 'Industrial operator performing abrasive shot blasting on steel pipes to remove mill scale and rust',
+  },
 ];

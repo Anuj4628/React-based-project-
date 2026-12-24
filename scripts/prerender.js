@@ -105,6 +105,12 @@ const routes = [
     description: 'Custom welded and hot-dip galvanized structural steel frames, machinery skids, and equipment platforms. Engineered to client drawings.',
     canonical: 'https://mfindustrialsolutions.com/products/steel-frame',
   },
+  {
+    path: '/products/shot-blasting',
+    title: 'Industrial Shot Blasting & Surface Preparation | MF Industrial Solutions',
+    description: 'Abrasive shot blasting for steel pipes, plates, and fabricated structures. Effective removal of rust, mill scale, and surface contaminants for durable coating adhesion.',
+    canonical: 'https://mfindustrialsolutions.com/products/shot-blasting',
+  },
 ];
 
 function prerender() {

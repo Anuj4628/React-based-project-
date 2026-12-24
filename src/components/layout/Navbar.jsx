@@ -12,6 +12,7 @@ const dropdownProductSlugs = [
   'base-plate',
   'earthing-patti',
   'steel-frame',
+  'shot-blasting',
 ];
 
 const dropdownProducts = productsCatalogue.filter((prod) =>
@@ -117,8 +118,8 @@ export default function Navbar() {
       <header
         ref={headerRef}
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${isScrolled
-            ? 'bg-[#F4F5F7]/95 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(12,12,12,0.07)] border-b border-[#D1D5DB] py-2.5 sm:py-3'
-            : 'bg-[#F4F5F7] border-b border-[#E2E8F0] py-4 sm:py-5'
+            ? 'bg-[#F4F5F7]/95 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(12,12,12,0.07)] border-b border-[#D1D5DB] py-1 sm:py-1.5'
+            : 'bg-[#F4F5F7] border-b border-[#E2E8F0] py-1.5 sm:py-2'
           }`}
       >
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
@@ -129,27 +130,27 @@ export default function Navbar() {
               className="group relative flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C10A0E] rounded-lg transition-transform"
               aria-label="MetalForge MF Industrial Solutions Home"
             >
-              {/* Desktop Logo: 220–240px wide, maintaining exact aspect ratio, sharp & transparent */}
+              {/* Desktop Logo: Maximized inside existing navbar height via reduced outer padding */}
               <div
                 className={`hidden sm:flex items-center transition-all duration-300 ${isScrolled
-                    ? 'w-[205px] h-[82px] xl:w-[220px] xl:h-[88px]'
-                    : 'w-[220px] h-[88px] xl:w-[240px] xl:h-[96px]'
+                    ? 'h-[76px] xl:h-[84px] w-auto'
+                    : 'h-[88px] xl:h-[104px] w-auto'
                   }`}
               >
                 <img
                   src="/images/logo/logo.png"
-                  alt="MetalForge - MF Industrial Solutions Private Limited Logo"
-                  className="w-full h-full object-contain object-left transition-transform duration-200 group-hover:scale-[1.01]"
+                  alt="MFIS Metal Forge Industrial Solutions Private Limited Logo"
+                  className="h-full w-auto object-contain object-left transition-transform duration-200 group-hover:scale-[1.02]"
                   loading="eager"
                 />
               </div>
 
-              {/* Mobile Logo: ~170px wide, crisp and cleanly readable */}
-              <div className="flex sm:hidden items-center w-[170px] h-[68px]">
+              {/* Mobile Logo: Larger crisp lockup without expanding mobile header height */}
+              <div className="flex sm:hidden items-center h-[72px] w-auto">
                 <img
                   src="/images/logo/logo.png"
-                  alt="MetalForge - MF Industrial Solutions Logo"
-                  className="w-full h-full object-contain object-left"
+                  alt="MFIS Metal Forge Industrial Solutions Logo"
+                  className="h-full w-auto object-contain object-left"
                   loading="eager"
                 />
               </div>
@@ -278,12 +279,12 @@ export default function Navbar() {
             aria-label="Mobile Navigation Menu"
           >
             {/* Drawer Header */}
-            <div className="p-5 border-b border-[#E2E8F0] flex items-center justify-between sticky top-0 bg-[#F4F5F7]/95 backdrop-blur-sm z-10">
-              <div className="flex items-center w-44 h-14">
+            <div className="p-4 sm:p-5 border-b border-[#E2E8F0] flex items-center justify-between sticky top-0 bg-[#F4F5F7]/95 backdrop-blur-sm z-10">
+              <div className="flex items-center h-16 w-auto">
                 <img
                   src="/images/logo/logo.png"
-                  alt="MetalForge - MF Industrial Solutions Logo"
-                  className="w-full h-full object-contain object-left"
+                  alt="MFIS Metal Forge Industrial Solutions Logo"
+                  className="h-full w-auto object-contain object-left"
                 />
               </div>
               <button

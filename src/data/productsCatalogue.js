@@ -358,6 +358,50 @@ export const productsCatalogue = [
         'Custom welded and hot-dip galvanized structural steel frames, machinery skids, and equipment platforms. Engineered to client drawings with certified quality.',
     },
   },
+  {
+    id: '09',
+    name: 'Shot Blasting',
+    slug: 'shot-blasting',
+    category: 'Surface Preparation Technology',
+    image: '/images/products/product-galvanized-shot-blasting.webp',
+    imageAlt: 'Industrial operator performing abrasive shot blasting on steel pipes to remove mill scale, rust, and surface contaminants',
+    shortDescription:
+      'Industrial abrasive shot blasting for steel pipes, plates, and fabricated structures to remove rust, mill scale, and weld slag for superior coating adhesion.',
+    heroIntro:
+      'Engineered to deliver clean, contamination-free metal surfaces with a uniform anchor profile, our abrasive shot blasting prepares steel pipes, structural sections, and fabricated assemblies for long-lasting industrial coatings and galvanizing.',
+    overview: [
+      'Shot blasting is a controlled mechanical surface preparation process in which high-velocity metallic abrasive media (steel shot or angular steel grit) is propelled against steel surfaces. This impact thoroughly strips mill scale, surface oxidation, heavy rust, weld spatter, oil residue, and aged coatings down to clean base metal.',
+      'Unlike manual wire brushing or chemical cleaning alone, abrasive shot blasting establishes a consistent surface roughness (anchor profile) across flat plates, curved pipe exteriors, and weld seams. This textured profile dramatically improves mechanical bonding for epoxy primers, polyurethane paints, industrial protective linings, and metallic coatings.',
+      'We execute shot blasting across steel pipes, structural sections, base plates, tanks, and heavy fabricated steelwork—ensuring clean, uniform surface preparation tailored to project requirements and coating schedules.',
+    ],
+    keyFeatures: [
+      'Complete removal of mill scale, surface rust, weld slag, and flaking industrial residues',
+      'Creates a uniform mechanical anchor profile that strengthens primer and paint adhesion',
+      'Consistent cleaning performance across circular pipes, flat plates, angles, and weld seams',
+      'Dry mechanical surface preparation without leaving residual chemical films on bare steel',
+      'Executed on pipes, structural profiles, and fabricated assemblies per project requirements',
+    ],
+    applications: [
+      'Pre-coating surface preparation for industrial line pipes, headers, and hollow steel sections',
+      'Structural steel beams, channels, angles, and bridge girders prior to primer application',
+      'Fabricated steel skids, machinery frames, base plates, and storage tank shells',
+      'MS puddle flanges, heavy brackets, and welded sub-assemblies before finishing',
+      'Reconditioning weathered structural steel components for protective repainting or galvanizing',
+    ],
+    specifications: [
+      { label: 'Process Type', value: 'Mechanical Abrasive Shot & Grit Blast Cleaning' },
+      { label: 'Surface Contamination Removed', value: 'Mill Scale, Rust, Surface Oxides, Weld Slag & Old Coatings' },
+      { label: 'Eligible Steel Forms', value: 'Steel Pipes, Structural Sections, Plates & Fabricated Assemblies' },
+      { label: 'Surface Outcome', value: 'Clean Metal Finish with Uniform Coating Anchor Profile' },
+      { label: 'Downstream Compatibility', value: 'Epoxy Primers, Zinc-Rich Coatings, Industrial Paints & Galvanizing' },
+      { label: 'Technical Specifications', value: 'Processed according to component size and client project requirements' },
+    ],
+    seo: {
+      title: 'Industrial Shot Blasting & Surface Preparation | MF Industrial Solutions',
+      description:
+        'Abrasive shot blasting for steel pipes, plates, and fabricated structures. Effective removal of rust, mill scale, and surface contaminants for durable coating adhesion.',
+    },
+  },
 ];
 
 /**

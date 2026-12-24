@@ -81,13 +81,13 @@ export default function Footer() {
             {/* Elevated Company Logo Card */}
             <Link
               to="/"
-              className="inline-flex items-center px-5 py-3 rounded-2xl bg-white shadow-md border border-slate-700/30 mb-5 hover:opacity-95 transition-opacity"
+              className="inline-flex items-center px-5 py-3.5 rounded-2xl bg-white shadow-md border border-slate-700/30 mb-5 hover:opacity-95 transition-opacity"
               aria-label="MF Industrial Solutions Home"
             >
               <img
                 src="/images/logo/logo.png"
-                alt="MF Industrial Solutions Logo"
-                className="h-12 sm:h-13 w-auto object-contain"
+                alt="MFIS Metal Forge Industrial Solutions Private Limited Logo"
+                className="h-[76px] sm:h-[88px] w-auto object-contain"
                 loading="lazy"
               />
             </Link>
