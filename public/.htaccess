@@ -10,6 +10,12 @@ Options -MultiViews
   RewriteEngine On
   RewriteBase /
 
+  # 301 Redirects for Clean SEO URL Aliases
+  RewriteRule ^about-us/?$ /about [R=301,L]
+  RewriteRule ^(contact-us|get-a-quote)/?$ /contact [R=301,L]
+  RewriteRule ^services/shot-blasting/?$ /products/shot-blasting [R=301,L]
+  RewriteRule ^(galvanizing|hot-dip-galvanizing|why-galvanizing-is-important)/?$ /why-galvanizing [R=301,L]
+
   # Allow direct access to index.html
   RewriteRule ^index\.html$ - [L]
 

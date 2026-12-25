@@ -1,4 +1,6 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 
 /**
  * Homepage Section: Why Galvanizing Is Important
@@ -69,6 +71,17 @@ export default function WhyGalvanizingSection() {
           <p className="md:hidden text-center text-[11.5px] font-medium text-slate-400 mt-2 tracking-wide">
             Swipe horizontally to view all process stages &rarr;
           </p>
+
+          {/* Link to Complete Educational Galvanizing Guide */}
+          <div className="mt-8 text-center">
+            <Link
+              to="/why-galvanizing"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#FAF0F0] hover:bg-[#C10A0E] text-[#C10A0E] hover:text-white border border-red-200 font-bold text-[13px] sm:text-[13.5px] uppercase tracking-wider transition-all duration-200 shadow-xs"
+            >
+              <span>Read Complete Hot-Dip Galvanizing Guide &amp; FAQs</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
 
       </div>

@@ -11,7 +11,7 @@ export const serviceAreasData = {
     badge: 'MAHARASHTRA HUBS',
     heading: 'Regular Delivery Across Maharashtra',
     description:
-      'We provide regular deliveries to major industrial and manufacturing hubs across Maharashtra.',
+      'We provide regular deliveries to major industrial and infrastructure hubs across Maharashtra.',
     locations: [
       'Pune',
       'Chakan',

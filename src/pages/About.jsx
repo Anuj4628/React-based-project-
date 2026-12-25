@@ -18,6 +18,7 @@ export default function About() {
       <SEO
         title={seoRoutes.about.title}
         description={seoRoutes.about.description}
+        keywords={seoRoutes.about.keywords}
         canonical={seoRoutes.about.canonical}
         schema={generateBreadcrumbSchema(breadcrumbs)}
       />

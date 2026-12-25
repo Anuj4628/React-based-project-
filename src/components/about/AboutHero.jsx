@@ -108,7 +108,7 @@ export default function AboutHero() {
               <div className="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/40 shadow-xl flex items-center justify-between gap-4">
                 <div>
                   <span className="text-[11px] font-bold tracking-wider uppercase text-[#C10A0E] block mb-0.5">
-                    MANUFACTURING &amp; PROCESSING
+                    STOCKIST &amp; INDUSTRIAL SUPPLY
                   </span>
                   <h4 className="text-[14px] sm:text-[15.5px] font-bold text-[#0C0C0C] tracking-tight">
                     Industrial Steel &amp; Galvanizing Solutions

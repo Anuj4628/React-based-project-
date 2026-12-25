@@ -1,6 +1,10 @@
 import React from 'react';
 import SEO from '@/components/common/SEO';
-import { seoRoutes, generateBreadcrumbSchema } from '@/utils/seoConfig';
+import {
+  seoRoutes,
+  generateBreadcrumbSchema,
+  generateLocalBusinessSchemas,
+} from '@/utils/seoConfig';
 import ContactHero from '@/components/contact/ContactHero';
 import ContactInfoCards from '@/components/contact/ContactInfoCards';
 import ContactLocationsAndForm from '@/components/contact/ContactLocationsAndForm';
@@ -31,8 +35,12 @@ export default function Contact() {
       <SEO
         title={seoRoutes.contact.title}
         description={seoRoutes.contact.description}
+        keywords={seoRoutes.contact.keywords}
         canonical={seoRoutes.contact.canonical}
-        schema={generateBreadcrumbSchema(breadcrumbs)}
+        schema={[
+          generateBreadcrumbSchema(breadcrumbs),
+          ...generateLocalBusinessSchemas(),
+        ]}
       />
 
       {/* SECTION 1: CONTACT HERO */}

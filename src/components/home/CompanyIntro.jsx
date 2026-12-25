@@ -3,8 +3,8 @@ import { ShieldCheck, CheckCircle2, Award, ArrowUpRight } from 'lucide-react';
 
 const capabilities = [
   {
-    title: 'Steel Fabrication & Custom Manufacturing',
-    description: 'Custom components, gratings, cable trays, and structural brackets built to project specifications.',
+    title: 'Industrial Steel Supply & Custom Fabrication',
+    description: 'Puddle flanges, gratings, brackets, base plates, and structural steel components supplied to project requirements.',
   },
   {
     title: 'Steel Plate Cutting & Precision Drilling',
@@ -61,13 +61,13 @@ export default function CompanyIntro() {
             {/* Professional, Factual Company Paragraphs */}
             <div className="space-y-4 text-[15px] sm:text-[16px] xl:text-[16.5px] leading-relaxed text-[#374151] mb-8 sm:mb-10">
               <p>
-                <strong className="font-semibold text-[#0C0C0C]">MetalForge Industrial Solutions</strong> is a manufacturer, trader and supplier of quality steel materials and industrial products, catering to diverse project and industrial requirements.
+                <strong className="font-semibold text-[#0C0C0C]">MF Industrial Solutions Pvt. Ltd.</strong> is an industrial steel products supplier, stockist and trader dealing in quality steel materials and galvanized steel components for diverse project and infrastructure requirements.
               </p>
               <p>
-                We specialize in steel fabrication, material supply, precision plate cutting, drilling and customized industrial components, with a strong focus on quality, accuracy and reliability.
+                We specialize in industrial steel material supply, custom steel fabrication products, precision plate cutting, drilling, and project-ready steel components, with a strong focus on accuracy, documentation, and dependable dispatch.
               </p>
               <p>
-                We also deal in fabricated and galvanized materials, providing solutions to meet different industrial requirements with a focus on quality and dependable service.
+                We also supply hot-dip galvanized and fabricated materials, supporting contractors, EPCs, builders, and industrial buyers across Maharashtra and India with consistent service.
               </p>
             </div>
 

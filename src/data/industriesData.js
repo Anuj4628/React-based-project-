@@ -24,7 +24,7 @@ export const industriesData = [
     sectorCode: '03',
     name: 'Heavy Engineering',
     description:
-      'High-yield structural steels, crane beams, and forged components engineered for heavy manufacturing equipment and civil infrastructure.',
+      'High-yield structural steels, crane beams, and forged components supplied for heavy engineering equipment and civil infrastructure.',
     image: '/images/industries/heavy-engineering.webp',
   },
   {

@@ -5,7 +5,7 @@ const whyConnectCards = [
   {
     number: '01',
     title: 'CUSTOM FABRICATION SOLUTIONS',
-    category: 'TAILORED MANUFACTURING',
+    category: 'PROJECT-SPECIFIC SUPPLY',
     icon: Layers,
     description:
       'Fabrication support for project-specific steel components and industrial requirements.',
@@ -90,7 +90,7 @@ export default function ContactWhyConnect() {
           </h2>
 
           <p className="text-[#4A5568] text-[15.5px] sm:text-[17px] leading-relaxed max-w-2xl mx-auto font-normal">
-            At MF Industrial Solutions, we understand that every project has different technical and manufacturing requirements. We focus on practical fabrication solutions, precision-driven processes and dependable coordination to support your project needs.
+            At MF Industrial Solutions, we understand that every project has different technical and supply requirements. We focus on dependable industrial steel products, accurate drawing coordination, and timely dispatch to support your project needs.
           </p>
         </div>
 

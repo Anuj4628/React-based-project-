@@ -1,5 +1,6 @@
 import React from 'react';
 import { Phone } from 'lucide-react';
+import { trackEvent } from '@/utils/analytics';
 
 /**
  * Global Floating Contact Buttons (Call & WhatsApp)
@@ -14,6 +15,7 @@ export default function FloatingContactButtons() {
       {/* 1. CALL BUTTON */}
       <a
         href="tel:+918446265332"
+        onClick={() => trackEvent('phone_click', { location: 'floating_button' })}
         aria-label="Call Us: +91 84462 65332"
         title="Call Us: +91 84462 65332"
         className="group relative flex items-center justify-center w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-[#C10A0E] text-white shadow-lg shadow-red-900/30 hover:bg-[#A5080C] hover:scale-105 active:scale-95 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#C10A0E]"
@@ -31,6 +33,7 @@ export default function FloatingContactButtons() {
         href="https://wa.me/917030000160"
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => trackEvent('whatsapp_click', { location: 'floating_button' })}
         aria-label="Chat on WhatsApp: +91 70300 00160"
         title="Chat on WhatsApp: +91 70300 00160"
         className="group relative flex items-center justify-center w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-900/30 hover:bg-[#20BD5A] hover:scale-105 active:scale-95 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#25D366]"

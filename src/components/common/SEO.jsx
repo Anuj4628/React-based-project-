@@ -4,18 +4,26 @@ import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } from '@/utils/constants';
 
 /**
  * Reusable SEO Component using React Helmet Async
+ * Avoids duplicate brand suffixes and supports single or multiple JSON-LD schemas.
  */
 export default function SEO({
   title,
-  description = 'MF Industrial Solutions specializes in custom steel fabrication, MS puddle flanges, steel gratings, cable trays, solar mounting hardware, and partner hot-dip galvanizing.',
+  description = 'MF Industrial Solutions Pvt. Ltd. is an industrial steel products supplier, stockist and trader dealing in hot-dip galvanized steel products, gratings, brackets, puddle flanges, base plates, and earthing patti in Maharashtra.',
   canonical,
   ogImage = DEFAULT_OG_IMAGE,
   keywords,
   schema,
   noIndex = false,
 }) {
-  const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} | Precision Steel Fabrication`;
+  const hasBrandSuffix =
+    title && (title.includes(SITE_NAME) || title.includes('MF Industrial'));
+  const fullTitle = title
+    ? hasBrandSuffix
+      ? title
+      : `${title} | ${SITE_NAME}`
+    : `${SITE_NAME} | Industrial Steel Products Supplier & Stockist`;
   const canonicalUrl = canonical || SITE_URL;
+  const schemas = Array.isArray(schema) ? schema.filter(Boolean) : schema ? [schema] : [];
 
   return (
     <Helmet>
@@ -49,11 +57,11 @@ export default function SEO({
       <meta name="twitter:image" content={ogImage} />
 
       {/* JSON-LD Structured Data */}
-      {schema && (
-        <script type="application/ld+json">
-          {JSON.stringify(schema)}
+      {schemas.map((item, idx) => (
+        <script key={idx} type="application/ld+json">
+          {JSON.stringify(item)}
         </script>
-      )}
+      ))}
     </Helmet>
   );
 }

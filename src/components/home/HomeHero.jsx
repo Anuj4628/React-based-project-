@@ -275,6 +275,8 @@ export default function HomeHero() {
                   alt={slide.imageAlt}
                   className={`w-full h-full object-cover ${slide.imagePosition || 'object-center'}`}
                   loading={idx === 0 ? 'eager' : 'lazy'}
+                  fetchPriority={idx === 0 ? 'high' : 'auto'}
+                  decoding="async"
                 />
                 {/* Subtle vignette/contrast overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/20" />

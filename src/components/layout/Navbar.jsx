@@ -117,9 +117,9 @@ export default function Navbar() {
     <>
       <header
         ref={headerRef}
-        className={`sticky top-0 z-40 w-full transition-all duration-300 ${isScrolled
-            ? 'bg-[#F4F5F7]/95 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(12,12,12,0.07)] border-b border-[#D1D5DB] py-1 sm:py-1.5'
-            : 'bg-[#F4F5F7] border-b border-[#E2E8F0] py-1.5 sm:py-2'
+        className={`sticky top-0 z-40 w-full transition-colors duration-300 py-1 sm:py-1.5 ${isScrolled
+            ? 'bg-[#F4F5F7]/95 backdrop-blur-md shadow-[0_4px_20px_-4px_rgba(12,12,12,0.07)] border-b border-[#D1D5DB]'
+            : 'bg-[#F4F5F7] border-b border-[#E2E8F0]'
           }`}
       >
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
@@ -130,13 +130,8 @@ export default function Navbar() {
               className="group relative flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C10A0E] rounded-lg transition-transform"
               aria-label="MetalForge MF Industrial Solutions Home"
             >
-              {/* Desktop Logo: Maximized inside existing navbar height via reduced outer padding */}
-              <div
-                className={`hidden sm:flex items-center transition-all duration-300 ${isScrolled
-                    ? 'h-[76px] xl:h-[84px] w-auto'
-                    : 'h-[88px] xl:h-[104px] w-auto'
-                  }`}
-              >
+              {/* Desktop Logo: Larger lockup, constant size on scroll */}
+              <div className="hidden sm:flex items-center h-[96px] lg:h-[108px] xl:h-[120px] w-auto">
                 <img
                   src="/images/logo/logo.png"
                   alt="MFIS Metal Forge Industrial Solutions Private Limited Logo"
@@ -145,8 +140,8 @@ export default function Navbar() {
                 />
               </div>
 
-              {/* Mobile Logo: Larger crisp lockup without expanding mobile header height */}
-              <div className="flex sm:hidden items-center h-[72px] w-auto">
+              {/* Mobile Logo: Larger lockup, constant size on scroll */}
+              <div className="flex sm:hidden items-center h-[80px] w-auto">
                 <img
                   src="/images/logo/logo.png"
                   alt="MFIS Metal Forge Industrial Solutions Logo"

@@ -77,7 +77,7 @@ export const productsData = [
     category: 'ELECTRICAL GROUNDING',
     title: 'Earthing Patti',
     description:
-      'Durable galvanized iron and steel flat earthing strips (earthing patti) manufactured for dependable electrical grounding networks, substations, and lightning protection.',
+      'Durable galvanized iron and steel flat earthing strips (earthing patti) supplied for dependable electrical grounding networks, substations, and lightning protection.',
     image: '/images/products/product-galvanized-earthing-patti.webp',
     imageAlt: 'Bundled galvanized steel earthing patti flat strips for industrial electrical grounding systems',
   },

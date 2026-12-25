@@ -3,12 +3,14 @@
  */
 export const SITE_URL = 'https://mfindustrialsolutions.com';
 export const SITE_NAME = 'MF Industrial Solutions';
-export const COMPANY_LEGAL_NAME = 'MetalForge Industrial Solutions Private Limited';
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/hero/mf-industrial-og.jpg`;
+export const COMPANY_LEGAL_NAME = 'MF Industrial Solutions Pvt. Ltd.';
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/hero/home-hero-puddle-flanges.jpg`;
 
 export const COMPANY_CONTACT = {
-  EMAIL: 'info@mfindustrialsolutions.com',
-  SALES_EMAIL: 'sales@mfindustrialsolutions.com',
-  PHONE: '+91-XXXXXXXXXX',
+  EMAIL: 'sales@metalforgeindustrialsolutionspvtltd.com',
+  SALES_EMAIL: 'sales@metalforgeindustrialsolutionspvtltd.com',
+  PHONE: '+91 84462 65332',
+  PHONE_RAW: '+918446265332',
+  WHATSAPP: '+91 70300 00160',
   COUNTRY: 'India',
 };

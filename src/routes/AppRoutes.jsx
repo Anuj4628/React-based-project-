@@ -1,5 +1,5 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import MainLayout from '@/components/layout/MainLayout';
 import Home from '@/pages/Home';
 import About from '@/pages/About';
@@ -26,6 +26,13 @@ export default function AppRoutes() {
         <Route path="/why-galvanizing" element={<WhyGalvanizing />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/get-a-quote" element={<GetQuote />} />
+        {/* Clean SEO URL Aliases */}
+        <Route path="/about-us" element={<Navigate to="/about" replace />} />
+        <Route path="/contact-us" element={<Navigate to="/contact" replace />} />
+        <Route path="/services/shot-blasting" element={<Navigate to="/products/shot-blasting" replace />} />
+        <Route path="/galvanizing" element={<Navigate to="/why-galvanizing" replace />} />
+        <Route path="/hot-dip-galvanizing" element={<Navigate to="/why-galvanizing" replace />} />
+        <Route path="/why-galvanizing-is-important" element={<Navigate to="/why-galvanizing" replace />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

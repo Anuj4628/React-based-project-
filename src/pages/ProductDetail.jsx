@@ -2,6 +2,12 @@ import React, { useEffect } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import SEO from '@/components/common/SEO';
 import { productsCatalogue, getProductBySlug } from '@/data/productsCatalogue';
+import { productSeoData } from '@/data/productSeoData';
+import {
+  generateBreadcrumbSchema,
+  generateProductSchema,
+  generateFaqSchema,
+} from '@/utils/seoConfig';
 import CTASection from '@/components/common/CTASection';
 import {
   ChevronRight,
@@ -35,12 +41,23 @@ export default function ProductDetail() {
     { name: product.name, url: `/products/${product.slug}` },
   ];
 
+  const seoMeta = productSeoData[product.slug];
+  const relatedProducts = (seoMeta?.relatedSlugs || [])
+    .map((relSlug) => getProductBySlug(relSlug))
+    .filter(Boolean);
+
   return (
     <div className="w-full bg-[#FAF0F0] text-[#0C0C0C] select-none">
       <SEO
-        title={product.seo.title}
-        description={product.seo.description}
+        title={seoMeta?.seoTitle || product.seo.title}
+        description={seoMeta?.seoDescription || product.seo.description}
+        keywords={seoMeta?.keywords?.join(', ')}
         canonical={`https://mfindustrialsolutions.com/products/${product.slug}`}
+        schema={[
+          generateBreadcrumbSchema(breadcrumbs),
+          generateProductSchema(product),
+          generateFaqSchema(seoMeta?.faqs),
+        ]}
       />
 
       {/* ============================================================== */}
@@ -354,13 +371,105 @@ export default function ProductDetail() {
               <div className="p-4 sm:p-5 bg-[#FFF5F5] border-t border-red-200 flex items-start gap-3">
                 <Info className="w-5 h-5 text-[#C10A0E] shrink-0 mt-0.5" />
                 <p className="text-[13px] sm:text-[13.5px] text-slate-600 leading-relaxed">
-                  <strong className="text-[#0C0C0C] font-semibold">Note on Project Specifications:</strong> Dimensions and parameters listed above include sample reference dimensions. Final thickness, drill patterns, coating micron requirements, and dimensions are manufactured to approved client drawings and project requirements.
+                  <strong className="text-[#0C0C0C] font-semibold">Note on Project Specifications:</strong> Dimensions and parameters listed above include sample reference dimensions. Final thickness, drill patterns, coating micron requirements, and dimensions are supplied strictly to approved client drawings and project requirements.{' '}
+                  <Link
+                    to="/why-galvanizing"
+                    className="font-semibold text-[#C10A0E] hover:underline"
+                  >
+                    Learn how hot-dip galvanizing protects steel &rarr;
+                  </Link>
                 </p>
               </div>
             </div>
           </div>
         </div>
       </section>
+
+      {/* ============================================================== */}
+      {/* 5B. PRODUCT FAQS & RELATED PRODUCTS INTERNAL LINKING           */}
+      {/* ============================================================== */}
+      {(seoMeta?.faqs?.length > 0 || relatedProducts.length > 0) && (
+        <section
+          aria-label={`${product.name} FAQs and Related Products`}
+          className="relative w-full bg-white text-[#0C0C0C] py-14 sm:py-16 lg:py-18 border-b border-slate-100"
+        >
+          <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 space-y-14">
+            {seoMeta?.faqs?.length > 0 && (
+              <div className="max-w-4xl mx-auto">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FAF0F0] border border-red-200 shadow-sm mb-3">
+                  <span className="w-2 h-2 rounded-full bg-[#C10A0E]" />
+                  <span className="text-[11.5px] font-bold tracking-[0.2em] uppercase text-[#C10A0E]">
+                    PRODUCT FAQS
+                  </span>
+                </div>
+                <h2 className="font-condensed font-extrabold uppercase leading-[1.0] tracking-tight text-[30px] sm:text-[38px] text-[#0C0C0C] mb-6">
+                  FREQUENTLY ASKED QUESTIONS
+                </h2>
+                <div className="space-y-4">
+                  {seoMeta.faqs.map((faq) => (
+                    <div
+                      key={faq.question}
+                      className="rounded-2xl bg-[#FAF0F0]/60 border border-red-100 p-5 sm:p-6 flex items-start gap-3.5"
+                    >
+                      <HelpCircle className="w-5 h-5 text-[#C10A0E] shrink-0 mt-0.5" />
+                      <div>
+                        <h3 className="text-[15.5px] sm:text-[16px] font-bold text-[#0C0C0C] mb-1.5">
+                          {faq.question}
+                        </h3>
+                        <p className="text-[14px] sm:text-[14.5px] text-[#4A5568] leading-relaxed">
+                          {faq.answer}
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {relatedProducts.length > 0 && (
+              <div className="max-w-5xl mx-auto">
+                <div className="flex items-center justify-between gap-4 mb-6">
+                  <h2 className="font-condensed font-extrabold uppercase text-[26px] sm:text-[32px] text-[#0C0C0C]">
+                    RELATED INDUSTRIAL PRODUCTS
+                  </h2>
+                  <Link
+                    to="/products"
+                    className="text-[13px] font-bold uppercase tracking-wider text-[#C10A0E] hover:underline shrink-0"
+                  >
+                    View All Products &rarr;
+                  </Link>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                  {relatedProducts.map((rel) => (
+                    <Link
+                      key={rel.slug}
+                      to={`/products/${rel.slug}`}
+                      className="group bg-[#FAF0F0]/50 hover:bg-white rounded-2xl p-4 border border-red-100 hover:border-red-300 shadow-xs hover:shadow-md transition-all duration-200 flex items-center gap-4"
+                    >
+                      <div className="w-16 h-16 rounded-xl bg-white border border-red-100 p-1.5 flex items-center justify-center shrink-0">
+                        <img
+                          src={rel.image}
+                          alt={rel.imageAlt}
+                          className="max-h-full max-w-full object-contain"
+                          loading="lazy"
+                        />
+                      </div>
+                      <div className="min-w-0">
+                        <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#C10A0E] block">
+                          {rel.category}
+                        </span>
+                        <h3 className="font-condensed font-extrabold uppercase text-[19px] text-[#0C0C0C] group-hover:text-[#C10A0E] truncate">
+                          {rel.name}
+                        </h3>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* ============================================================== */}
       {/* 6. PRODUCT-SPECIFIC ENQUIRY CALLOUT BANNER                     */}

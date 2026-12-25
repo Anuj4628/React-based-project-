@@ -5,13 +5,13 @@ export const companyInfo = {
   name: 'MF Industrial Solutions',
   legalName: 'MF Industrial Solutions Pvt. Ltd.',
   officialDomain: 'https://mfindustrialsolutions.com',
-  tagline: 'Precision Steel Fabrication & Industrial Engineering Solutions',
+  tagline: 'Industrial Steel Products Supplier, Stockist & Trader',
   summary:
-    'MF Industrial Solutions is an industrial manufacturing and steel fabrication enterprise specializing in custom steel fabrication, puddle flanges, hand-made gratings, cable management systems, solar mounting hardware, and partner hot-dip galvanizing.',
+    'MF Industrial Solutions Pvt. Ltd. is an industrial steel products supplier, stockist and trader dealing in hot-dip galvanized steel products, puddle flanges, brackets, gratings, pipes, angles, base plates, earthing patti, and steel frames across Maharashtra and India.',
   mission:
-    'To deliver precision-engineered steel fabrication and heavy industrial components adhering strictly to structural drawings, project tolerances, and scheduled delivery timelines.',
+    'To support industrial, infrastructure, and EPC project requirements as a dependable steel products supplier and stockist committed to accurate specifications, quality documentation, and timely dispatch.',
   vision:
-    'To be the trusted steel fabrication and manufacturing partner for infrastructure contractors, solar EPC firms, and heavy industrial developers across India.',
+    'To be a trusted industrial steel stockist and trading partner for contractors, builders, fabricators, and infrastructure projects across Maharashtra and India.',
 
   isAddressVerified: true,
   isContactVerified: true,
@@ -43,7 +43,7 @@ export const companyInfo = {
       'https://www.google.com/maps/search/?api=1&query=N.K.+Compound,+Anand+Nagar+MIDC,+Ambernath+East,+Maharashtra+421506',
   },
 
-  // Pune Branch Office / Fabrication Facility
+  // Pune Branch Office / Facility
   puneAddress: {
     label: 'Pune Location',
     name: 'MF Industrial Solutions – Pune',
@@ -61,8 +61,8 @@ export const companyInfo = {
   },
 
   businessDetails: {
-    businessType: 'Industrial Manufacturing & Steel Fabrication',
+    businessType: 'Industrial Steel Products Supplier, Stockist & Trader',
     partnerGalvanizingNote:
-      'All hot-dip galvanizing is executed through ISO/IS compliant approved industrial partner facilities under strict coating thickness and adhesion inspections. The company does not operate an in-house galvanizing plant.',
+      'MF Industrial Solutions supplies hot-dip galvanized steel products and coordinates galvanizing requirements through approved industrial partner facilities. The company does not own or operate an in-house galvanizing plant.',
   },
 };

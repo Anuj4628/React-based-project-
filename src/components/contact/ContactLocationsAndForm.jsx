@@ -14,6 +14,7 @@ import {
   ChevronDown,
 } from 'lucide-react';
 import { companyInfo } from '@/data/company';
+import { trackEvent } from '@/utils/analytics';
 
 const serviceOptions = [
   'Steel Fabrication',
@@ -158,6 +159,7 @@ export default function ContactLocationsAndForm() {
     });
 
     if (Object.keys(newErrors).length === 0) {
+      trackEvent('generate_lead', { service: formData.service });
       setIsModalOpen(true);
     }
   };

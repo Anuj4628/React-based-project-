@@ -31,6 +31,7 @@ export default function Quality() {
       <SEO
         title={seoRoutes.quality.title}
         description={seoRoutes.quality.description}
+        keywords={seoRoutes.quality.keywords}
         canonical={seoRoutes.quality.canonical}
         schema={generateBreadcrumbSchema(breadcrumbs)}
       />

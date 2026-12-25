@@ -78,7 +78,7 @@ export default function ContactInfoCards() {
           </h2>
 
           <p className="text-[#4A5568] text-[15.5px] sm:text-[17px] leading-relaxed max-w-2xl mx-auto font-normal">
-            Connect with MF Industrial Solutions for your steel fabrication, manufacturing and galvanizing requirements. Our team is ready to assist you with product enquiries, technical discussions and project requirements.
+            Connect with MF Industrial Solutions for your industrial steel supply, galvanized steel products, and project requirements. Our team is ready to assist you with product enquiries, stock availability, and technical discussions.
           </p>
         </div>
 

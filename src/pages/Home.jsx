@@ -1,6 +1,10 @@
 import React from 'react';
 import SEO from '@/components/common/SEO';
-import { seoRoutes, generateOrganizationSchema } from '@/utils/seoConfig';
+import {
+  seoRoutes,
+  generateOrganizationSchema,
+  generateLocalBusinessSchemas,
+} from '@/utils/seoConfig';
 import HomeHero from '@/components/home/HomeHero';
 import CompanyIntro from '@/components/home/CompanyIntro';
 import ProductsSection from '@/components/home/ProductsSection';
@@ -17,8 +21,12 @@ export default function Home() {
       <SEO
         title={seoRoutes.home.title}
         description={seoRoutes.home.description}
+        keywords={seoRoutes.home.keywords}
         canonical={seoRoutes.home.canonical}
-        schema={generateOrganizationSchema()}
+        schema={[
+          generateOrganizationSchema(),
+          ...generateLocalBusinessSchemas(),
+        ]}
       />
       <HomeHero />
       <CompanyIntro />

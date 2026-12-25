@@ -17,6 +17,7 @@ export default function Products() {
       <SEO
         title={seoRoutes.products.title}
         description={seoRoutes.products.description}
+        keywords={seoRoutes.products.keywords}
         canonical={seoRoutes.products.canonical}
         schema={generateBreadcrumbSchema(breadcrumbs)}
       />

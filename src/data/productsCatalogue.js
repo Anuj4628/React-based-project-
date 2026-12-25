@@ -42,7 +42,7 @@ export const productsCatalogue = [
       { label: 'End Connection', value: 'Drilled Bolted End Flange, Plain End, or Beveled Weld End' },
       { label: 'Surface Protection', value: 'Hot-Dip Galvanized Zinc Coating for Corrosion Resistance' },
       { label: 'Custom Fabrication', value: 'Fabricated to project wall thickness, sleeve OD, and flange PCD' },
-      { label: 'Technical Specifications', value: 'Manufactured strictly to client engineering drawings on enquiry' },
+      { label: 'Technical Specifications', value: 'Supplied strictly to client engineering drawings on enquiry' },
     ],
     seo: {
       title: 'Hot-Dip Galvanized Fabricated Puddle Flange | MF Industrial Solutions',
@@ -150,7 +150,7 @@ export const productsCatalogue = [
     heroIntro:
       'Combining high torsional rigidity and uniform zinc coating, our industrial steel pipes are engineered for dependable performance in structural framework, scaffolding, and industrial distribution lines.',
     overview: [
-      'MF Industrial Solutions provides industrial-grade galvanized steel hollow sections and pipes engineered to meet rigorous structural and fluid conveyance demands. Manufactured from premium steel coils and seamless/welded pipe stock, each section features uniform wall thickness and smooth bore geometry.',
+      'MF Industrial Solutions stocks and supplies industrial-grade galvanized steel hollow sections and pipes engineered to meet rigorous structural and fluid conveyance demands. Sourced from quality steel coils and seamless or welded pipe stock, each section features uniform wall thickness and smooth bore geometry.',
       'The comprehensive hot-dip galvanizing process covers both external surfaces and accessible interior channels, shielding the underlying steel from humidity, aggressive soils, and industrial atmospheres.',
       'These hollow sections offer an exceptional strength-to-weight ratio, making them the preferred choice for structural support columns, conduit runs, perimeter railings, and heavy machinery chassis.',
     ],
@@ -194,7 +194,7 @@ export const productsCatalogue = [
     heroIntro:
       'Engineered for structural rigidity and dependable load-bearing performance, our galvanized steel angles provide superior corrosion protection across demanding infrastructure and mechanical installations.',
     overview: [
-      'Industrial steel angles (L-profiles) are fundamental structural components manufactured from quality structural steel and finished with a robust hot-dip galvanized zinc coating. The 90-degree angular geometry provides exceptional resistance to bending and torsional stresses across multi-directional load paths.',
+      'Industrial steel angles (L-profiles) are fundamental structural components supplied in quality structural steel and finished with a robust hot-dip galvanized zinc coating. The 90-degree angular geometry provides exceptional resistance to bending and torsional stresses across multi-directional load paths.',
       'Our galvanized angles are available in both equal-leg and unequal-leg configurations, suitable for precision bolting, modular welding, and direct site erection. The metallurgically bonded zinc layer protects internal and external surfaces against atmospheric corrosion, moisture, and chemical exposure in outdoor and industrial environments.',
       'Whether utilized in power transmission towers, equipment support skids, or building frameworks, these angles deliver long service life with minimal maintenance overhead.',
     ],
@@ -218,7 +218,7 @@ export const productsCatalogue = [
       { label: 'Length Options', value: 'Standard 6m / Custom cut-to-length per drawing' },
       { label: 'Surface Finish', value: 'Hot-Dip Galvanized / Self-Colour available on enquiry' },
       { label: 'Fabrication Services', value: 'Precision cutting, punching, and slotted drilling available' },
-      { label: 'Technical Specifications', value: 'Manufactured to project drawings and client specifications' },
+      { label: 'Technical Specifications', value: 'Supplied to project drawings and client specifications' },
     ],
     seo: {
       title: 'Galvanized Steel Angle | MF Industrial Solutions',
@@ -259,7 +259,7 @@ export const productsCatalogue = [
     specifications: [
       { label: 'Product Type', value: 'Precision-Cut & Drilled Structural Steel Base Plate' },
       { label: 'Material & Fabrication', value: 'Structural Mild Steel Plate — Precision Cut, Deburred & Drilled' },
-      { label: 'Available Sizes & Thickness', value: 'Manufactured in custom dimensions and plate thicknesses as per client drawings' },
+      { label: 'Available Sizes & Thickness', value: 'Supplied in custom dimensions and plate thicknesses as per client drawings' },
       { label: 'Hole Configuration', value: 'Custom anchor bolt hole diameters, counts, and pitch patterns on enquiry' },
       { label: 'Surface Finish', value: 'Self-Color / Mill Finish or Hot-Dip Galvanized Zinc Coating' },
       { label: 'Customization', value: 'Custom shapes, gusset slots, and center cutouts fabricated to project requirements' },
@@ -267,7 +267,7 @@ export const productsCatalogue = [
     seo: {
       title: 'Structural Steel Base Plates (Cut & Drilled) | MF Industrial Solutions',
       description:
-        'Precision-cut and drilled steel base plates manufactured to client drawings for structural columns, machinery mounting, and galvanized foundation assemblies.',
+        'Precision-cut and drilled steel base plates supplied to client drawings for structural columns, machinery mounting, and galvanized foundation assemblies.',
     },
   },
   {
@@ -280,7 +280,7 @@ export const productsCatalogue = [
     shortDescription:
       'High-durability galvanized steel flat strips (earthing patti) designed for reliable electrical grounding networks, earthing grids, and lightning protection systems.',
     heroIntro:
-      'Manufactured to provide a safe, low-resistance path for fault and surge currents into the earth, our galvanized earthing patti (GI earthing strips) protect electrical infrastructure, substations, and industrial facilities.',
+      'Supplied to provide a safe, low-resistance path for fault and surge currents into the earth, our galvanized earthing patti (GI earthing strips) protect electrical infrastructure, substations, and industrial facilities.',
     overview: [
       'Earthing patti, also known as galvanized iron (GI) earthing flat or grounding strip, is a continuous flat steel conductor used to interconnect electrical equipment enclosures, transformer neutrals, earth pits, and lightning arrestors. It ensures rapid dissipation of fault currents, static charges, and lightning surges safely to the ground.',
       'Our earthing patti is produced from quality steel flat sections with smooth edges and consistent cross-sectional dimensions, followed by hot-dip galvanizing to form a tightly bonded protective zinc layer. This zinc coating shields the strip from soil acidity, moisture, and underground electrochemical corrosion.',
@@ -295,7 +295,7 @@ export const productsCatalogue = [
     ],
     applications: [
       'Electrical substations, switchyards, transformer yards, and DG set grounding networks',
-      'Industrial manufacturing plants, process machinery frames, and motor control center (MCC) panels',
+      'Industrial process plants, machinery frames, and motor control center (MCC) panels',
       'Building lightning protection systems (LPS), rooftop air terminals, and down conductors',
       'Solar power plants, inverter stations, telecom towers, and commercial facility earthing pits',
       'Cable tray bonding, structural steel earthing continuity, and petrochemical grounding grids',
@@ -350,7 +350,7 @@ export const productsCatalogue = [
       { label: 'Dimensional Capacity', value: 'Fabricated to project-specified length, width, and height' },
       { label: 'Corrosion Protection', value: 'Hot-Dip Galvanized complete immersion coating' },
       { label: 'Fabrication Standards', value: 'Certified welding, dimensional verification, and quality inspection' },
-      { label: 'Technical Specifications', value: 'Custom engineered and manufactured strictly to client CAD drawings' },
+      { label: 'Technical Specifications', value: 'Supplied strictly to client CAD drawings and project specifications' },
     ],
     seo: {
       title: 'Custom Fabricated Galvanized Steel Frames | MF Industrial Solutions',
