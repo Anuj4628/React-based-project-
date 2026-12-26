@@ -106,26 +106,50 @@ export default function ContactInfoCards() {
                 Speak directly with our technical support and commercial project managers.
               </p>
 
-              <div className="p-3 bg-white rounded-xl border border-red-100 mb-3 flex items-center justify-between gap-2 shadow-xs">
-                <a
-                  href={`tel:${companyInfo.contact.phoneRaw}`}
-                  className="font-bold text-[15px] sm:text-[16px] text-[#0C0C0C] hover:text-[#C10A0E] transition-colors truncate"
-                  title={companyInfo.contact.phone}
-                >
-                  {companyInfo.contact.phone}
-                </a>
-                <button
-                  type="button"
-                  onClick={(e) => handleCopy(e, companyInfo.contact.phone, 'card-phone')}
-                  aria-label="Copy phone"
-                  className="p-1.5 rounded-lg text-slate-500 hover:text-[#C10A0E] hover:bg-red-50 transition-colors"
-                >
-                  {copiedKey === 'card-phone' ? (
-                    <Check className="w-4 h-4 text-emerald-600 stroke-[2.5]" />
-                  ) : (
-                    <Copy className="w-4 h-4" />
-                  )}
-                </button>
+              <div className="space-y-2.5 mb-3">
+                <div className="p-3 bg-white rounded-xl border border-red-100 flex items-center justify-between gap-2 shadow-xs">
+                  <a
+                    href={`tel:${companyInfo.contact.phoneRaw}`}
+                    className="font-bold text-[15px] sm:text-[16px] text-[#0C0C0C] hover:text-[#C10A0E] transition-colors truncate"
+                    title={companyInfo.contact.phone}
+                  >
+                    {companyInfo.contact.phone}
+                  </a>
+                  <button
+                    type="button"
+                    onClick={(e) => handleCopy(e, companyInfo.contact.phone, 'card-phone')}
+                    aria-label="Copy phone"
+                    className="p-1.5 rounded-lg text-slate-500 hover:text-[#C10A0E] hover:bg-red-50 transition-colors"
+                  >
+                    {copiedKey === 'card-phone' ? (
+                      <Check className="w-4 h-4 text-emerald-600 stroke-[2.5]" />
+                    ) : (
+                      <Copy className="w-4 h-4" />
+                    )}
+                  </button>
+                </div>
+
+                <div className="p-3 bg-white rounded-xl border border-red-100 flex items-center justify-between gap-2 shadow-xs">
+                  <a
+                    href={`tel:${companyInfo.contact.mobileRaw}`}
+                    className="font-bold text-[15px] sm:text-[16px] text-[#0C0C0C] hover:text-[#C10A0E] transition-colors truncate"
+                    title={companyInfo.contact.mobile}
+                  >
+                    {companyInfo.contact.mobile}
+                  </a>
+                  <button
+                    type="button"
+                    onClick={(e) => handleCopy(e, companyInfo.contact.mobile, 'card-mobile')}
+                    aria-label="Copy mobile number"
+                    className="p-1.5 rounded-lg text-slate-500 hover:text-[#C10A0E] hover:bg-red-50 transition-colors"
+                  >
+                    {copiedKey === 'card-mobile' ? (
+                      <Check className="w-4 h-4 text-emerald-600 stroke-[2.5]" />
+                    ) : (
+                      <Copy className="w-4 h-4" />
+                    )}
+                  </button>
+                </div>
               </div>
             </div>
 
@@ -249,7 +273,7 @@ export default function ContactInfoCards() {
         {/* ------------------------------------------------------------------ */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
           
-          {/* LOCATION CARD 1: REGISTERED OFFICE (AMBERNATH / THANE) */}
+          {/* LOCATION CARD 1: REGISTERED OFFICE (CHAKAN / PUNE) */}
           <div className="group relative rounded-3xl bg-[#FAF0F0]/50 hover:bg-[#FAF0F0] border-2 border-red-100 hover:border-red-300 p-6 sm:p-8 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-5">
@@ -262,7 +286,7 @@ export default function ContactInfoCards() {
                       LOCATION 1 — HEAD OFFICE
                     </span>
                     <h3 className="font-condensed font-extrabold uppercase text-[20px] sm:text-[23px] text-[#0C0C0C] tracking-tight leading-tight">
-                      REGISTERED OFFICE (AMBERNATH / THANE)
+                      REGISTERED OFFICE (CHAKAN / PUNE)
                     </h3>
                   </div>
                 </div>
@@ -274,9 +298,9 @@ export default function ContactInfoCards() {
                   MF Industrial Solutions Pvt. Ltd.
                 </p>
                 <address className="not-italic text-[14px] sm:text-[14.5px] leading-relaxed text-slate-700 space-y-0.5">
-                  <p>N.K. Compound, Anand Nagar MIDC,</p>
-                  <p>Ambernath (E),</p>
-                  <p>District Thane, Maharashtra – 421506, India.</p>
+                  <p>Gat No. 283, Nanekarwadi, Chakan,</p>
+                  <p>Taluka Khed,</p>
+                  <p>District Pune, Maharashtra – 410501, India.</p>
                 </address>
               </div>
             </div>
@@ -297,7 +321,7 @@ export default function ContactInfoCards() {
             </div>
           </div>
 
-          {/* LOCATION CARD 2: PUNE FACILITY (CHAKAN / KHED) */}
+          {/* LOCATION CARD 2: AMBERNATH FACILITY (MIDC / THANE) */}
           <div className="group relative rounded-3xl bg-[#FAF0F0]/50 hover:bg-[#FAF0F0] border-2 border-red-100 hover:border-red-300 p-6 sm:p-8 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-5">
@@ -307,24 +331,24 @@ export default function ContactInfoCards() {
                   </div>
                   <div>
                     <span className="block text-[11px] font-bold uppercase tracking-wider text-[#C10A0E]">
-                      LOCATION 2 — PUNE BRANCH
+                      LOCATION 2 — AMBERNATH BRANCH
                     </span>
                     <h3 className="font-condensed font-extrabold uppercase text-[20px] sm:text-[23px] text-[#0C0C0C] tracking-tight leading-tight">
-                      PUNE FACILITY (CHAKAN / KHED)
+                      AMBERNATH FACILITY (MIDC / THANE)
                     </h3>
                   </div>
                 </div>
               </div>
 
-              {/* Complete Address - No Shortening, No Clipping */}
+              {/* Complete Address */}
               <div className="p-4 sm:p-5 bg-white rounded-2xl border border-red-100 mb-4 shadow-xs">
                 <p className="font-bold text-[#0C0C0C] text-[15px] sm:text-[16px] mb-1.5 tracking-tight">
-                  MF Industrial Solutions – Pune
+                  MF Industrial Solutions – Ambernath
                 </p>
                 <address className="not-italic text-[14px] sm:text-[14.5px] leading-relaxed text-slate-700 space-y-0.5">
-                  <p>Gat No. 283, Nanekarwadi, Chakan,</p>
-                  <p>Taluka Khed,</p>
-                  <p>District Pune, Maharashtra – 410501, India.</p>
+                  <p>N.K. Compound, Anand Nagar MIDC,</p>
+                  <p>Ambernath (E),</p>
+                  <p>District Thane, Maharashtra – 421506, India.</p>
                 </address>
               </div>
             </div>
@@ -334,7 +358,7 @@ export default function ContactInfoCards() {
                 Working Hours: Mon – Sat (9:00 AM – 7:00 PM)
               </span>
               <a
-                href={companyInfo.puneAddress.googleMapsUrl}
+                href={companyInfo.secondaryAddress.googleMapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-red-200 text-[#C10A0E] font-bold hover:bg-[#C10A0E] hover:text-white transition-colors shadow-xs self-start sm:self-auto"

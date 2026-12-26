@@ -4,7 +4,7 @@
 export const companyInfo = {
   name: 'MF Industrial Solutions',
   legalName: 'MF Industrial Solutions Pvt. Ltd.',
-  officialDomain: 'https://mfindustrialsolutions.com',
+  officialDomain: 'https://metalforgeindustrialsolutionspvtltd.com',
   tagline: 'Industrial Steel Products Supplier, Stockist & Trader',
   summary:
     'MF Industrial Solutions Pvt. Ltd. is an industrial steel products supplier, stockist and trader dealing in hot-dip galvanized steel products, puddle flanges, brackets, gratings, pipes, angles, base plates, earthing patti, and steel frames across Maharashtra and India.',
@@ -21,15 +21,35 @@ export const companyInfo = {
     displayEmail: 'sales@metalforgeindustrialsolutionspvtltd.com',
     phone: '+91 84462 65332',
     phoneRaw: '+918446265332',
+    mobile: '+91 70300 00160',
+    mobileRaw: '+917030000160',
     whatsapp: '+91 70300 00160',
     whatsappRaw: '917030000160',
     workingHours: 'Monday – Saturday: 9:00 AM – 7:00 PM IST',
   },
 
-  // Primary Registered Office (Ambernath MIDC / Thane)
+  // Primary Registered Office (Chakan, Pune)
   primaryAddress: {
     label: 'Registered Office',
     name: 'MF Industrial Solutions Pvt. Ltd.',
+    street: 'Gat No. 283, Nanekarwadi, Chakan, Taluka Khed',
+    city: 'Pune',
+    taluka: 'Khed',
+    district: 'Pune',
+    state: 'Maharashtra',
+    country: 'India',
+    postalCode: '410501',
+    fullFormatted:
+      'Gat No. 283, Nanekarwadi, Chakan, Taluka Khed, District Pune, Maharashtra – 410501, India',
+    mapQuery: 'Gat No. 283, Nanekarwadi, Chakan, Taluka Khed, Pune, Maharashtra 410501',
+    googleMapsUrl:
+      'https://www.google.com/maps/search/?api=1&query=Gat+No.+283+Nanekarwadi+Chakan+Khed+Pune+Maharashtra+410501',
+  },
+
+  // Second Location (Ambernath MIDC / Thane)
+  secondaryAddress: {
+    label: 'Ambernath Location',
+    name: 'MF Industrial Solutions – Ambernath',
     street: 'N.K. Compound, Anand Nagar MIDC',
     city: 'Ambernath (E)',
     district: 'Thane',
@@ -41,23 +61,6 @@ export const companyInfo = {
     mapQuery: 'N.K. Compound, Anand Nagar MIDC, Ambernath East, Maharashtra 421506',
     googleMapsUrl:
       'https://www.google.com/maps/search/?api=1&query=N.K.+Compound,+Anand+Nagar+MIDC,+Ambernath+East,+Maharashtra+421506',
-  },
-
-  // Pune Branch Office / Facility
-  puneAddress: {
-    label: 'Pune Location',
-    name: 'MF Industrial Solutions – Pune',
-    street: 'Gat No. 283, Nanekarwadi, Chakan',
-    taluka: 'Khed',
-    district: 'Pune',
-    state: 'Maharashtra',
-    country: 'India',
-    postalCode: '410501',
-    fullFormatted:
-      'Gat No. 283, Nanekarwadi, Chakan, Taluka Khed, District Pune, Maharashtra – 410501, India',
-    mapQuery: 'Gat No. 283, Nanekarwadi, Chakan, Taluka Khed, Pune, Maharashtra 410501',
-    googleMapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Gat+No.+283+Nanekarwadi+Chakan+Khed+Pune+Maharashtra+410501',
   },
 
   businessDetails: {

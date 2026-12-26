@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://mfindustrialsolutions.com/sitemap.xml
+Sitemap: https://metalforgeindustrialsolutionspvtltd.com/sitemap.xml

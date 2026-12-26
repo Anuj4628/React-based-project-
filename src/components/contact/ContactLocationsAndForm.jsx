@@ -33,24 +33,7 @@ const locationsData = [
     id: 'primary',
     tag: 'REGISTERED OFFICE',
     companyName: 'MF Industrial Solutions Pvt. Ltd.',
-    shortTitle: 'Registered Office (Ambernath / Thane)',
-    completeAddress:
-      'N.K. Compound, Anand Nagar MIDC, Ambernath (E), District Thane, Maharashtra – 421506, India.',
-    addressLines: [
-      'N.K. Compound, Anand Nagar MIDC,',
-      'Ambernath (E),',
-      'District Thane, Maharashtra – 421506, India.',
-    ],
-    hours: 'Monday – Saturday: 9:00 AM – 7:00 PM IST',
-    googleMapsUrl: companyInfo.primaryAddress.googleMapsUrl,
-    embedUrl:
-      'https://maps.google.com/maps?q=N.K.+Compound,+Anand+Nagar+MIDC,+Ambernath+East,+Maharashtra+421506&t=&z=15&ie=UTF8&iwloc=&output=embed',
-  },
-  {
-    id: 'pune',
-    tag: 'PUNE FACILITY',
-    companyName: 'MF Industrial Solutions – Pune',
-    shortTitle: 'Pune Location (Chakan / Khed)',
+    shortTitle: 'Registered Office (Chakan / Pune)',
     completeAddress:
       'Gat No. 283, Nanekarwadi, Chakan, Taluka Khed, District Pune, Maharashtra – 410501, India.',
     addressLines: [
@@ -59,9 +42,26 @@ const locationsData = [
       'District Pune, Maharashtra – 410501, India.',
     ],
     hours: 'Monday – Saturday: 9:00 AM – 7:00 PM IST',
-    googleMapsUrl: companyInfo.puneAddress.googleMapsUrl,
+    googleMapsUrl: companyInfo.primaryAddress.googleMapsUrl,
     embedUrl:
       'https://maps.google.com/maps?q=Gat+No.+283,+Nanekarwadi,+Chakan,+Khed,+Pune,+Maharashtra+410501&t=&z=15&ie=UTF8&iwloc=&output=embed',
+  },
+  {
+    id: 'ambernath',
+    tag: 'AMBERNATH FACILITY',
+    companyName: 'MF Industrial Solutions – Ambernath',
+    shortTitle: 'Ambernath Location (MIDC / Thane)',
+    completeAddress:
+      'N.K. Compound, Anand Nagar MIDC, Ambernath (E), District Thane, Maharashtra – 421506, India.',
+    addressLines: [
+      'N.K. Compound, Anand Nagar MIDC,',
+      'Ambernath (E),',
+      'District Thane, Maharashtra – 421506, India.',
+    ],
+    hours: 'Monday – Saturday: 9:00 AM – 7:00 PM IST',
+    googleMapsUrl: companyInfo.secondaryAddress.googleMapsUrl,
+    embedUrl:
+      'https://maps.google.com/maps?q=N.K.+Compound,+Anand+Nagar+MIDC,+Ambernath+East,+Maharashtra+421506&t=&z=15&ie=UTF8&iwloc=&output=embed',
   },
 ];
 

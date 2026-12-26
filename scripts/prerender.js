@@ -13,96 +13,96 @@ const routes = [
     title: 'Industrial Steel Products Supplier in Maharashtra | MF Industrial Solutions',
     description:
       'MF Industrial Solutions Pvt. Ltd. is an industrial steel products supplier and stockist dealing in galvanized steel products, gratings, brackets, puddle flanges, base plates, earthing patti and industrial components in Maharashtra.',
-    canonical: 'https://mfindustrialsolutions.com/',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/',
   },
   {
     path: '/about',
     title: 'About MF Industrial Solutions Pvt. Ltd. | Steel Supplier & Stockist',
     description:
       'Learn about MF Industrial Solutions Pvt. Ltd., an industrial steel products supplier, stockist and trader serving industrial, infrastructure and EPC requirements across Maharashtra and India.',
-    canonical: 'https://mfindustrialsolutions.com/about',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/about',
   },
   {
     path: '/products',
     title: 'Industrial Steel Products Stockist & Supplier in Mumbai, Pune | MF Industrial',
     description:
       'Explore puddle flanges, steel brackets, gratings, pipes, angles, base plates, earthing patti, steel frames and shot blasting from MF Industrial Solutions.',
-    canonical: 'https://mfindustrialsolutions.com/products',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products',
   },
   {
     path: '/quality',
     title: 'Steel Product Quality & Inspection | MF Industrial Solutions',
     description:
       'Explore our approach to product quality, material verification, inspection and test certificate documentation for industrial steel products and galvanized components.',
-    canonical: 'https://mfindustrialsolutions.com/quality',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/quality',
   },
   {
     path: '/why-galvanizing',
     title: 'Why Galvanizing Is Important | Hot-Dip Galvanizing Guide | MF Industrial Solutions',
     description:
       'Educational guide on what is galvanizing, the hot-dip galvanizing process, benefits of zinc coating on steel, galvanizing vs painting, applications, and FAQs.',
-    canonical: 'https://mfindustrialsolutions.com/why-galvanizing',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/why-galvanizing',
   },
   {
     path: '/contact',
     title: 'Contact Industrial Steel Supplier in Ambernath & Pune | MF Industrial',
     description:
       'Contact MF Industrial Solutions Pvt. Ltd. for industrial steel products and galvanized steel supply enquiries. Registered office in Anand Nagar MIDC, Ambernath and Pune facility in Chakan.',
-    canonical: 'https://mfindustrialsolutions.com/contact',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/contact',
   },
   {
     path: '/products/puddle-flange',
     title: 'Puddle Flange Supplier in India & Stockist in Mumbai, Pune | MF Industrial Solutions',
     description: 'Leading MS and hot-dip galvanized puddle flange supplier and stockist in Mumbai, Navi Mumbai, Pune & Maharashtra for water pipelines, RCC tanks, and STP/ETP projects.',
-    canonical: 'https://mfindustrialsolutions.com/products/puddle-flange',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/puddle-flange',
   },
   {
     path: '/products/bracket',
     title: 'Steel Bracket Supplier in India & MS Bracket Stockist Maharashtra | MF Industrial Solutions',
     description: 'Trusted steel bracket supplier, stockist and trader in Mumbai, Thane, Navi Mumbai, Pune & Maharashtra for GI brackets, fabricated mounting brackets, and pipe supports.',
-    canonical: 'https://mfindustrialsolutions.com/products/bracket',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/bracket',
   },
   {
     path: '/products/grating',
     title: 'Steel Grating Supplier in India & Galvanized Grating Stockist Mumbai | MF Industrial Solutions',
     description: 'Reliable steel grating supplier and industrial grating stockist in Mumbai, Navi Mumbai, Thane, Pune & Maharashtra for heavy-duty MS and hot-dip galvanized gratings.',
-    canonical: 'https://mfindustrialsolutions.com/products/grating',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/grating',
   },
   {
     path: '/products/pipe',
     title: 'MS Pipe Supplier Maharashtra & Galvanized Steel Pipe Stockist Mumbai | MF Industrial Solutions',
     description: 'Trusted MS pipe supplier, GI pipe stockist and steel pipe trader in Mumbai, Navi Mumbai, Thane, Ambernath, Pune & across India for structural and industrial piping.',
-    canonical: 'https://mfindustrialsolutions.com/products/pipe',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/pipe',
   },
   {
     path: '/products/angle',
     title: 'MS Angle Supplier in India & Galvanized Steel Angle Stockist Maharashtra | MF Industrial Solutions',
     description: 'Industrial MS angle supplier and galvanized steel angle stockist in Mumbai, Navi Mumbai, Thane, Pune & Maharashtra for towers, skids, and structural framework.',
-    canonical: 'https://mfindustrialsolutions.com/products/angle',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/angle',
   },
   {
     path: '/products/base-plate',
     title: 'Steel Base Plate Supplier in India & MS Base Plate Stockist Mumbai | MF Industrial Solutions',
     description: 'Reliable MS and hot-dip galvanized steel base plate supplier, stockist and trader in Mumbai, Navi Mumbai, Pune & Maharashtra for columns, anchor bolts, and machinery.',
-    canonical: 'https://mfindustrialsolutions.com/products/base-plate',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/base-plate',
   },
   {
     path: '/products/earthing-patti',
     title: 'GI Earthing Patti Supplier in India & Earthing Strip Stockist Maharashtra | MF Industrial Solutions',
     description: 'Trusted GI earthing patti supplier and hot-dip galvanized earthing strip stockist in Mumbai, Navi Mumbai, Thane, Pune & Maharashtra for substations and grounding grids.',
-    canonical: 'https://mfindustrialsolutions.com/products/earthing-patti',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/earthing-patti',
   },
   {
     path: '/products/steel-frame',
     title: 'Industrial Steel Frame Supplier in India & Fabricated Frame Stockist | MF Industrial Solutions',
     description: 'Trusted industrial steel frame supplier and fabricated steel structure trader in Mumbai, Thane, Navi Mumbai, Pune & Maharashtra for skids, platforms, and solar mounts.',
-    canonical: 'https://mfindustrialsolutions.com/products/steel-frame',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/steel-frame',
   },
   {
     path: '/products/shot-blasting',
     title: 'Shot Blasting Services in Maharashtra & Mumbai | Surface Preparation | MF Industrial Solutions',
     description: 'Industrial shot blasting services in Mumbai, Navi Mumbai, Thane, Ambernath & Pune for steel pipes, plates, and structural components—rust, mill scale, and surface cleaning.',
-    canonical: 'https://mfindustrialsolutions.com/products/shot-blasting',
+    canonical: 'https://metalforgeindustrialsolutionspvtltd.com/products/shot-blasting',
   },
 ];
 

@@ -193,6 +193,51 @@ export default function Footer() {
                 </div>
               </div>
 
+              {/* Row 1B: Mobile Number */}
+              <div className="bg-[#182032] border border-[#26334D] hover:border-red-900/40 rounded-xl p-3 flex items-center justify-between gap-3 transition-colors">
+                <div className="w-10 h-10 rounded-lg bg-[#202B42] flex items-center justify-center shrink-0">
+                  <Phone className="w-4 h-4 text-[#C10A0E]" />
+                </div>
+
+                <div className="flex-1 min-w-0 pr-1">
+                  <span className="block text-[10.5px] font-bold tracking-wider uppercase text-slate-400 mb-0.5">
+                    MOBILE NUMBER
+                  </span>
+                  <a
+                    href={`tel:${companyInfo.contact.mobileRaw}`}
+                    className="block text-[14px] font-semibold text-white hover:text-red-400 transition-colors truncate"
+                    title={companyInfo.contact.mobile}
+                  >
+                    {companyInfo.contact.mobile}
+                  </a>
+                </div>
+
+                <div className="relative shrink-0">
+                  <button
+                    type="button"
+                    onClick={(e) => handleCopy(e, companyInfo.contact.mobile, 'mobile')}
+                    aria-label="Copy Mobile Number"
+                    title="Copy Mobile Number"
+                    className={`flex items-center justify-center w-8 h-8 rounded-lg transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C10A0E] ${copiedKey === 'mobile'
+                        ? 'bg-emerald-600 text-white shadow-md shadow-emerald-950/40'
+                        : 'bg-[#202B42] hover:bg-[#C10A0E] text-slate-300 hover:text-white border border-[#2E3C59] hover:border-[#C10A0E]'
+                      }`}
+                  >
+                    {copiedKey === 'mobile' ? (
+                      <Check className="w-3.5 h-3.5 text-white stroke-[2.5]" />
+                    ) : (
+                      <Copy className="w-3.5 h-3.5 text-slate-300" />
+                    )}
+                  </button>
+
+                  {copiedKey === 'mobile' && (
+                    <span className="absolute bottom-full right-0 mb-1.5 px-2 py-0.5 rounded bg-emerald-600 text-white text-[10.5px] font-bold whitespace-nowrap shadow-lg animate-in fade-in duration-150 z-20">
+                      Copied!
+                    </span>
+                  )}
+                </div>
+              </div>
+
               {/* Row 2: WhatsApp */}
               <div className="bg-[#182032] border border-[#26334D] hover:border-emerald-900/40 rounded-xl p-3 flex items-center justify-between gap-3 transition-colors">
                 <div className="w-10 h-10 rounded-lg bg-[#202B42] flex items-center justify-center shrink-0">
@@ -327,22 +372,22 @@ export default function Footer() {
                   <p className="font-semibold text-white text-[13.5px] mb-0.5">
                     {companyInfo.primaryAddress.name}
                   </p>
-                  <p>N.K. Compound, Anand Nagar MIDC,</p>
-                  <p>Ambernath (E), MH – 421506, India</p>
+                  <p>Gat No. 283, Nanekarwadi, Chakan,</p>
+                  <p>Taluka Khed, District Pune, Maharashtra – 410501, India</p>
                 </address>
               </div>
 
-              {/* LOCATION 2: Pune Branch / Facility */}
+              {/* LOCATION 2: Ambernath MIDC Location */}
               <div className="bg-[#182032] border border-[#26334D] hover:border-red-900/40 rounded-xl p-3.5 transition-colors">
                 <div className="flex items-center justify-between gap-2 mb-2 pb-1.5 border-b border-[#243048]">
                   <div className="flex items-center gap-2">
                     <MapPin className="w-4 h-4 text-[#C10A0E] shrink-0" />
                     <span className="text-[11px] font-bold tracking-wider uppercase text-white">
-                      PUNE LOCATION
+                      AMBERNATH LOCATION
                     </span>
                   </div>
                   <a
-                    href={companyInfo.puneAddress.googleMapsUrl}
+                    href={companyInfo.secondaryAddress.googleMapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-[11px] font-semibold text-red-400 hover:text-red-300 transition-colors"
@@ -354,10 +399,10 @@ export default function Footer() {
 
                 <address className="not-italic text-[13px] leading-relaxed text-slate-300">
                   <p className="font-semibold text-white text-[13.5px] mb-0.5">
-                    {companyInfo.puneAddress.name}
+                    {companyInfo.secondaryAddress.name}
                   </p>
-                  <p>Gat No. 283, Nanekarwadi, Chakan,</p>
-                  <p>Taluka Khed, District Pune, Maharashtra – 410501, India</p>
+                  <p>N.K. Compound, Anand Nagar MIDC,</p>
+                  <p>Ambernath (E), MH – 421506, India</p>
                 </address>
               </div>
             </div>

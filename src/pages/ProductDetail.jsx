@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import SEO from '@/components/common/SEO';
+import { SITE_URL } from '@/utils/constants';
 import { productsCatalogue, getProductBySlug } from '@/data/productsCatalogue';
 import { productSeoData } from '@/data/productSeoData';
 import {
@@ -52,7 +53,7 @@ export default function ProductDetail() {
         title={seoMeta?.seoTitle || product.seo.title}
         description={seoMeta?.seoDescription || product.seo.description}
         keywords={seoMeta?.keywords?.join(', ')}
-        canonical={`https://mfindustrialsolutions.com/products/${product.slug}`}
+        canonical={`${SITE_URL}/products/${product.slug}`}
         schema={[
           generateBreadcrumbSchema(breadcrumbs),
           generateProductSchema(product),
